@@ -70,3 +70,31 @@ Oversikten dekker de dressene Jeger.no har testet, og de modellene søket fant. 
 Sum ca. **8 500–8 700 kr** kontant.
 
 **Järnheimr Reinheimen 2.0** ([Jeger.no 2025](https://www.jeger.no/jaktklaer/jaktdresser/gjennomtenkt-norskutviklet-jaktdress)): dressen fikk **9/10**, buksa 8/10. 3 lag, børstet og stille ytterstoff, **vannsøyle 20 000 mm** (dobbelt så høy som Hogna 3L), 990 g. «Ekstremt gode luftemuligheter», dype lommer. Minus: buksa «bør/må brukes med buksesele». Ikke Gore-Tex, men den tetter mye av gapet til Gore-Tex for 3 499 kr mot 5 300+ kr for Härkila Forest Hunter.
+
+## Gore-Tex-alternativer med lager i str. 50/52/L (sjekket 29.11.2026)
+
+### Jaktbukse
+
+| Bukse | Gore-Tex | Test | Pris | Lager i din størrelse |
+|---|---|---|---|---|
+| **Härkila Forest Hunter GTX** (grønn/brun) | Ja | Jeger.no 7/10: vær 9, lyd 9 | **5 599 kr** hos [harkila.com](https://harkila.com/nb-no/shop/jaktklaer-til-herre/jaktbukser/forest-hunter-gtx-trousers-10002). Fra ca. 4 500–4 770 kr hos forhandlere via [Prisjakt](https://www.prisjakt.no/product.php?p=13804331) | **Ja.** 50/32: 98 stk, 52/32: 85 stk, 52/30: 7 stk. 50/30 utsolgt til juni 2027 |
+| Härkila Forest Hunter GTX camo | Ja | Samme bukse i kamuflasje | 5 999 kr hos harkila.com | Ja. 50/32: 20 stk, 52/32: 19 stk |
+| Chevalier Hamilton GTX | Ja | Ikke testet av Jeger.no | 469,90 € hos [Varuste](https://varuste.net/no/p109237/chevalier-hamilton-gtx-pants-men) (restpartier fra 319,90 €). Fra 2 649 kr på Prisjakt | 46–52 er listet. Lager per størrelse ikke bekreftet |
+| Norrøna Finnskogen Gore-Tex | Ja | Jeger.no 6/10 (ytterstoffet trekker vann) | ca. 6 000 kr | Ikke sjekket. Anbefales ikke |
+| Härkila Kenmore GTX (nikkers) | Ja | – | 5 699 kr | Utsolgt i 50 og 52 |
+| **Järnheimr Reinheimen 2.0** (referanse) | Nei, 20 000 mm | Jeger.no 8/10 for buksa | 3 499 kr | Ikke lesbart fra siden |
+
+### Selebukse til topptur
+
+| Selebukse | Gore-Tex | Test | Pris | Lager i din størrelse |
+|---|---|---|---|---|
+| **Rab Khroma Latok GTX Pro Bib** | Ja, Pro | Fri Flyt 9/10, komfort 10 | **503,60 €** hos [Bergzeit.de](https://www.bergzeit.de/p/rab-herren-khroma-latok-gtx-bib-hose/1154126/) ≈ 6 200–6 400 kr levert | **Ja, L på lager** (også S, M, XL) |
+| Norrøna Møre GTX Salopette | Ja, Pro | Fri Flyt 9/10, slitestyrke 9 | Ca. 6 990 kr hos [norrona.com](https://www.norrona.com/nb-NO/produkter/more/more-gore-tex-salopette-herre/) (siden viste 699 USD) | Ja, L i alle fire farger |
+| Sweet Crusader Gore-Tex Pro | Ja, Pro | Fri Flyt 9/10 i alt | Outlettilbudet er borte: Sweets produktsider gir 404, Bergfreunde er utsolgt, Varuste 679 € | Ikke bekreftet noe sted |
+| **Bergans Breathe 3L Bib** (referanse) | Nei, 20 000 mm | Fri Flyt 9/10 | 354,20 € ≈ 4 400–4 600 kr levert | Ja, 52 |
+
+### Anbefaling
+
+- **Jaktbukse med Gore-Tex: Härkila Forest Hunter GTX i 52/32.** Den er på lager, best på vær og lyd, og den eneste testede Gore-Tex-buksa med sikker størrelse. Sjekk forhandlerne på Prisjakt først, der kan den være ca. 1 000 kr billigere enn hos Härkila. Merprisen mot Järnheimr er 1 000–2 100 kr.
+- **Selebukse med Gore-Tex: Rab Khroma Latok i L fra Bergzeit.** Den koster ca. 1 800 kr mer enn Bergans Breathe Bib. Størrelse L er ikke prøvd.
+- Bergans 52 tilsvarer normalt Härkila 52. 32" innerben passer 181 cm. Sjekk Härkilas størrelsesguide mot livvidden.
