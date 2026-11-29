@@ -58,3 +58,15 @@ Bergans Hogna V2 **9/10** (lett og luftig, «ikke helt lydsvak», 10 000 mm), H�
 ## Usikkerhet
 
 Oversikten dekker de dressene Jeger.no har testet, og de modellene søket fant. Den er ikke komplett: Sasta, Swedteam, Seeland, Deerhunter og Blaser er ikke gjennomgått (flere av dem bruker egne membraner). Prisene er laveste «fra»-priser 27.11 og gjelder ikke nødvendigvis din størrelse.
+
+## Kjøpsplan 29.11.2026: Järnheimr-bukse, selebukse og Hogna Windblock
+
+| Plagg | Beste kjøp | Pris | Frist |
+|---|---|---|---|
+| **Bergans Hogna Windblock Jacket, L** | Anton Sport. Medlemsprisen 1 874 kr (ordinær 2 499) ser ut til å kreve **to eller flere varer** i kurven («Kjøp 2 eller flere, få medlemspris»). Legg til en billig vare med samme merking, f.eks. Ronde Grimsbu softshellhanske 224 kr eller Devold Outdoor Wool Set 937 kr. Betal med bonusen på 1 462 kr | 1 874 + 224 = 2 098 kr, **636 kr kontant** etter bonus | 30.11 |
+| **Järnheimr Reinheimen 2.0 bukse** | [jarnheimr.com/no](https://jarnheimr.com/no/hunting/pants), eneste forhandler funnet. Ubrukt på FINN har ligget på 2 500–2 800 kr (XL og S) | 3 499 kr. Black Week-pris kunne ikke leses fra siden | – |
+| **Bergans Y MountainLine Breathe 3L Bib, 52** | [Bergzeit.de](https://www.bergzeit.de/p/bergans-herren-y-mountainline-breathe-3l-shell-bib-hose/1133983/), på lager 29.11 | 354,20 € ≈ 4 400–4 600 kr levert | Før 52 blir utsolgt |
+
+Sum ca. **8 500–8 700 kr** kontant.
+
+**Järnheimr Reinheimen 2.0** ([Jeger.no 2025](https://www.jeger.no/jaktklaer/jaktdresser/gjennomtenkt-norskutviklet-jaktdress)): dressen fikk **9/10**, buksa 8/10. 3 lag, børstet og stille ytterstoff, **vannsøyle 20 000 mm** (dobbelt så høy som Hogna 3L), 990 g. «Ekstremt gode luftemuligheter», dype lommer. Minus: buksa «bør/må brukes med buksesele». Ikke Gore-Tex, men den tetter mye av gapet til Gore-Tex for 3 499 kr mot 5 300+ kr for Härkila Forest Hunter.
