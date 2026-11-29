@@ -98,3 +98,15 @@ Sum ca. **8 500–8 700 kr** kontant.
 - **Jaktbukse med Gore-Tex: Härkila Forest Hunter GTX i 52/32.** Den er på lager, best på vær og lyd, og den eneste testede Gore-Tex-buksa med sikker størrelse. Sjekk forhandlerne på Prisjakt først, der kan den være ca. 1 000 kr billigere enn hos Härkila. Merprisen mot Järnheimr er 1 000–2 100 kr.
 - **Selebukse med Gore-Tex: Rab Khroma Latok i L fra Bergzeit.** Den koster ca. 1 800 kr mer enn Bergans Breathe Bib. Størrelse L er ikke prøvd.
 - Bergans 52 tilsvarer normalt Härkila 52. 32" innerben passer 181 cm. Sjekk Härkilas størrelsesguide mot livvidden.
+
+## Billigste pris per plagg (sjekket 29.11.2026)
+
+| Plagg | Billigst funnet | Neste | Merknad |
+|---|---|---|---|
+| Hogna Windblock Jacket, L | **Anton Sport 1 874 kr** medlem, til 30.11. Trolig bare med to varer i kurven | [Bergans.com](https://www.bergans.com/no/p/3803-hogna-windblock-jacket) 1 999 kr (Black Week, til 30.11), på lager. Intersport og Sport 1: 2 499 kr | Med Anton-bonusen (1 462 kr) blir Anton klart billigst kontant |
+| Järnheimr Reinheimen 2.0 bukse | jarnheimr.com 3 499 kr, eneste forhandler | Ubrukt på FINN 2 500–2 800 kr (XL, S) | – |
+| Härkila Forest Hunter GTX bukse | Ca. **4 769 kr** hos Hylte Hunting via [Prisjakt](https://www.prisjakt.no/product.php?p=13804331) (svensk butikk, størrelse ikke bekreftet) | [harkila.com](https://harkila.com/nb-no/shop/jaktklaer-til-herre/jaktbukser/forest-hunter-gtx-trousers-10002) 5 599 kr, 50/32 og 52/32 på lager | Outnorth har bare camo-utgaven, 5 999 kr |
+| Chevalier Hamilton GTX bukse | Fra 2 649 kr på Prisjakt | Varuste 469,90 € | Størrelse ikke bekreftet |
+| Bergans Breathe 3L Bib, 52 | [Bergzeit.de](https://www.bergzeit.de/p/bergans-herren-y-mountainline-breathe-3l-shell-bib-hose/1133983/) 354,20 € ≈ 4 400–4 600 kr | Ingen. Utsolgt ellers | – |
+| Rab Khroma Latok GTX Bib, L | [Bergzeit.de](https://www.bergzeit.de/p/rab-herren-khroma-latok-gtx-bib-hose/1154126/) 503,60 € ≈ 6 200–6 400 kr | Ingen norsk butikk funnet. Fri Flyt-pris 6 999 kr | Billigere i USA (380 USD hos evo), men ikke aktuelt med frakt og toll |
+| Norrøna Møre GTX Salopette, L | [Fjellsport](https://www.fjellsport.no/merker/norrona/norrona-more-gore-tex-salopette-ms-caviar-535084) 6 999 kr | Snowcountry 699 € (L på lager), norrona.com | Ingen rabatt funnet. Norrøna deltar ikke i Black Friday |
