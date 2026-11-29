@@ -110,3 +110,21 @@ Sum ca. **8 500–8 700 kr** kontant.
 | Bergans Breathe 3L Bib, 52 | [Bergzeit.de](https://www.bergzeit.de/p/bergans-herren-y-mountainline-breathe-3l-shell-bib-hose/1133983/) 354,20 € ≈ 4 400–4 600 kr | Ingen. Utsolgt ellers | – |
 | Rab Khroma Latok GTX Bib, L | [Bergzeit.de](https://www.bergzeit.de/p/rab-herren-khroma-latok-gtx-bib-hose/1154126/) 503,60 € ≈ 6 200–6 400 kr | Ingen norsk butikk funnet. Fri Flyt-pris 6 999 kr | Billigere i USA (380 USD hos evo), men ikke aktuelt med frakt og toll |
 | Norrøna Møre GTX Salopette, L | [Fjellsport](https://www.fjellsport.no/merker/norrona/norrona-more-gore-tex-salopette-ms-caviar-535084) 6 999 kr | Snowcountry 699 € (L på lager), norrona.com | Ingen rabatt funnet. Norrøna deltar ikke i Black Friday |
+
+## Butikkene: omdømme og risiko (søk 29.11.2026)
+
+Tallene er øyeblikksbilder fra Trustpilot, Trusted Shops og Reco, hentet via søk. Flere butikker har få anmeldelser, og misfornøyde kunder skriver oftere enn fornøyde.
+
+| Butikk | Selger | Vurdering | Det folk klager på | Risiko |
+|---|---|---|---|---|
+| **Bergans.com** | Bold-jakka, Hogna Windblock | 3,9–4,0 av 5, men bare 3–4 anmeldelser | Ingenting om nettbutikken. Ros for kundeservice | Lav. Norsk, retur til 15.1, 69 kr retur |
+| **Anton Sport** | Hogna Windblock | Totalscore ikke funnet. Anmeldelsene som kom opp, var mest negative | Returer og refusjoner som drar ut, ordre som ikke sendes | Lav–middels. Gratis retur i butikk reduserer risikoen |
+| **Bergzeit** (.de/.no) | Breathe Bib, Rab Khroma Latok | Bergzeit.no hos Trusted Shops: 7 anmeldelser siste år, mest positive. Bergzeit.at 4,0 (16). Bergzeit.it 2,5 (24) | Retur: en norsk kunde fikk ikke forhåndsbetalt returlapp, og returen ble dyrere enn varen | Middels. Bestill via **bergzeit.no**: kunder skriver at butikken dekker tollkostnadene. Retur til Tyskland må du trolig betale selv |
+| **Järnheimr** (jarnheimr.com) | Reinheimen 2.0 | Ingen anmeldelser av butikken funnet | – | Ukjent. Norsk merke og norsk angrerett (14 dager). Spør om returfrakt før du bestiller |
+| **Härkila** (harkila.com) | Forest Hunter GTX | 2,0–2,5 av 5 (47) | Mest produkter og garanti (varmejakker, støvler), ikke frakt | Middels. Sender fra Danmark, så sjekk fortolling og retur |
+| **Hylte Hunting** | Forest Hunter GTX, billigst | hylte-lantman.com 4,5 (437). hylte.dk ca. 4,1. hylte.no: få anmeldelser, flere negative (feil størrelse, lang svartid). Reco 3,4 (5) | Leveringstid lengre enn oppgitt | Middels. Svensk, så mva og fortolling kommer i tillegg |
+| **Varuste.net** | Chevalier Hamilton GTX | 4,3–4,5 av 5 (ca. 1 450) | Uventede tollgebyrer for kunder utenfor EU, treg kundeservice | Middels. Finsk |
+| **Fjellsport** | Staver, hodelykt, Norrøna Møre | 3,2 av 5 (284). Svarer på 93 % av negative | Blandet kundeservice | Lav. Norsk |
+| **Outnorth** | BD Traverse-staver | outnorth.fi 4,0 (3 300). outnorth.se 2,5 (ca. 2 000). outnorth.no: få | Trege refusjoner, defekte varer | Lav–middels. Åpent kjøp til 8.1 |
+
+**Slik reduserer du risikoen:** Betal med kredittkort eller Klarna (da kan du bestride kjøpet). Ta skjermbilde av pris og returvilkår. Prøv plagget innen 14 dager. Ved kjøp fra utlandet over 3 000 kr: regn med norsk mva (25 %) og fortollingsgebyr hvis butikken ikke krever inn mva selv.
