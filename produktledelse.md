@@ -140,15 +140,49 @@ Hypoteser som virker opplagte i dag, men ikke var det før noen beviste dem:
 
 Når det er bekreftet at produktet skaper verdi, er det tid for å fokusere på vekst.
 
-| Motor | Veksten kommer av | Virker når |
+| Motor | Veksten kommer av | Nøkkeltall |
 |---|---|---|
-| **Sticky** | At kundene blir værende | Tilgangen på nye kunder er større enn frafallet (*churn*) |
-| **Viral** | At kunder drar med seg nye kunder gjennom vanlig bruk | Hver kunde i snitt gir mer enn én ny kunde |
-| **Betalt** | Annonsering og salg | En kunde er verdt mer over tid (LTV) enn det koster å skaffe den (CAC) |
+| **Sticky** | Å tiltrekke kunder for lang tid og ikke slippe dem | Tilgangen på nye kunder (*customer acquisition rate*) må være høyere enn frafallet (*churn rate*) |
+| **Viral** | At produktet sprer seg som en epidemi og rekrutterer selv: hver ny kunde drar med seg flere, for eksempel med «inviter en venn». Sosiale medier og multi-level marketing | Viral koeffisient |
+| **Betalt** | Markedsføring for å skaffe kunder. Typisk for nettbutikker | LTV minus CPA |
 
-Sats på én motor om gangen.
+- **Churn rate:** andelen av kundene som faller fra i en periode.
+- **Viral koeffisient:** hvor mange nye kunder hver ny kunde drar med seg. Over 1 gir vekst som forsterker seg selv.
+- **CPA** (*cost per acquisition*): hva det koster å skaffe én kunde.
+- **LTV** (*lifetime value*): hva en kunde er verdt over hele kundeforholdet. Differansen mellom LTV og CPA bestemmer hvor fort selskapet kan vokse.
 
-_Notatene fra sammendraget stoppet ved overskriften. Tabellen er fylt inn fra boka._
+«Startups sulter ikke, de drukner», sa mentoren til Ries. Det er alltid mer en startup *kan* gjøre enn den rekker. Det viktige er å avgjøre hva den *bør* gjøre. Vekstmotorene er en måte å rette energien mot riktig sted: velg én og sats på den.
+
+### 5. Pivot eller holde ut
+
+- En god gründer gir ikke opp ved litt motvind, men holder heller ikke fast på ideen til det krasjer. Det trengs både utholdenhet og fleksibilitet.
+- En pivot er en endring i strategien for hvordan man når visjonen. Visjonen står fast (se nivåene under «Retning» over).
+
+Hvordan vite når det er tid for å pivotere? Tre steg:
+
+1. Etabler en baseline for dagens situasjon med en MVP.
+2. Juster MVP-en mot idealet gjennom flere runder med build–measure–learn.
+3. Pivot eller hold ut (*pivot or persevere*).
+
+- Hvis justeringene ikke forbedrer vekstmotoren, er det et tegn på at det trengs en pivot.
+- Det finnes alltid en gråsone. Er 17 % forbedring nok? Det finnes ingen klar grense. Det krever intuisjon, og den kommer bare med erfaring.
+
+| Vanlig pivot | Hva endres | Eksempel |
+|---|---|---|
+| **Kundesegment** | Hvem produktet er for | Den første målgruppen er ikke interessert, men en annen gruppe er det. Fokuser på dem |
+| **Inntektsmodell** (*value capture*) | Hvordan man tjener penger | Gi produktet bort gratis og ta betalt gjennom annonser. Vanlig for selskaper med viral vekstmotor |
+| **Vekstmotor** | Hvordan man vokser | Du trodde produktet var viralt, men oppdager at LTV er mye høyere enn CPA. Bytt fra viral til betalt motor |
+
+- En pivot er ikke et nederlag. Å oppdage at noe ikke virker er mindre hyggelig enn å oppdage at noe virker, men mye bedre enn å ikke vite.
+- Nesten alle vellykkede startups har gjort en større endring underveis.
+
+### Oppsummert
+
+1. Målet er å finne ut hva som er riktig å bygge, altså hva kundene vil ha og betaler for, så fort som mulig.
+2. Hypoteser bekreftes eller forkastes med eksperimenter sammen med kunder. En MVP er vanligvis grunnlaget for eksperimentet.
+3. Tre vanlige MVP-typer: video, concierge og Wizard of Oz.
+4. Hver startup har en vekstmotor: sticky, viral eller betalt.
+5. Vellykket gründerskap er utholdenhet og fleksibilitet samtidig. En pivot er ikke et nederlag.
 
 ## Sjekkliste før noe bygges
 
