@@ -20,6 +20,15 @@
 
 **Neste steg:** Sjekk bergans.com/outlet for **Bold 3L Bib i 52** i dag. Koster den ≤ 3 100 kr, kjøp den: matchende sett til ca. 6 200 kr totalt. Er den ikke på outlet, eller over ca. 3 800 kr, kjøp Breathe Bib i 52 fra Bergzeit.de, før 52 blir utsolgt. Prøv Bold Bib i 52 hvis du kan. Størrelsen bør være den samme som Breathe, men det er ikke bekreftet.
 
+## Status 1.12.2026: selebukse funnet på FINN
+
+**Anbefalt kjøp: brukt Bergans Y MountainLine Bold 3L Bib, str. 52, 3 000 kr** ([FINN 482111641](https://www.finn.no/recommerce/forsale/item/482111641), Egersund). «Pent brukt», brukt én sesong. Selger er BankID-verifisert med 9,9 av 10 på 59 vurderinger. Ny pris 5 699 kr, utsolgt overalt. Matcher Bold-jakka.
+
+- By 2 500–2 700 kr, og be om **Fiks ferdig** (24 timer til å stanse handelen).
+- Be om bilder av innsiden av leggene (kutt fra stålkanter), sømtapen innvendig og setet.
+- Samme selger har en str. 44 til 3 500 kr (482110329). Den er for liten.
+- Reserve: FINN-sett L + 52 til 5 250 kr, eller ny Breathe Bib i 52 fra Bergzeit, ca. 4 500 kr.
+
 ## Kort svar
 
 **Kjøp selebukse, ikke vanlig bukse. Kjøp jakke og bukse hver for seg, der hver av dem er billigst. Et matchende sett er ikke viktig.** Målet er rundt 7 500 kr for begge.
