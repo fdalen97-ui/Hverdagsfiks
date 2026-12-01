@@ -146,7 +146,7 @@ Når det er bekreftet at produktet skaper verdi, er det tid for å fokusere på 
 | **Viral** | At kunder drar med seg nye kunder gjennom vanlig bruk | Hver kunde i snitt gir mer enn én ny kunde |
 | **Betalt** | Annonsering og salg | En kunde er verdt mer over tid (LTV) enn det koster å skaffe den (CAC) |
 
-Satse på én motor om gangen.
+Sats på én motor om gangen.
 
 _Notatene fra sammendraget stoppet ved overskriften. Tabellen er fylt inn fra boka._
 
