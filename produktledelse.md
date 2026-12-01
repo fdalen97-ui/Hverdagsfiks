@@ -1,8 +1,8 @@
-# Produktledelse: produktrisiko og empowered teams
+# Produktledelse: produktrisiko, empowered teams og lean startup
 
 Sist oppdatert: 2026-12-01
 
-Notater fra sammendrag av Marty Cagans to bøker: *Inspired: How to Create Tech Products Customers Love* og *Empowered*.
+Notater fra sammendrag av tre bøker: *Inspired: How to Create Tech Products Customers Love* og *Empowered* (Marty Cagan), og *The Lean Startup* (Eric Ries).
 
 Kjernen: de fleste ideer virker ikke slik man tror. Finn ut av det før det bygges, og la teamet som eier problemet finne løsningen.
 
@@ -85,6 +85,71 @@ Lederen gir målet og konteksten. Teamet finner løsningen og tar eierskap til r
 - Spotify organiserte dette som *squads*: små, selvstyrte team med hver sin product owner og en agile coach (omtrent Scrum Master-rollen). Squads samles i *tribes*, fag går på tvers i *chapters*.
 - Scrum og Spotify sier *product owner*. Cagan sier *product manager* og mener rollen er større enn å stelle backloggen: den som har rollen står ansvarlig for verdi og forretning.
 
+## The Lean Startup: bygg, mål, lær
+
+Notater fra sammendrag av *The Lean Startup* (Eric Ries). Samme grunntanke som hos Cagan: finn ut hva som virker før du bruker tid på å bygge det ordentlig.
+
+- Mange tør ikke dele ideen sin fordi de er redde for at noen stjeler den. Men ingen forretningsidé er så smart at den vinner alene.
+- Det er ikke ideen, briljans, stå-på-vilje, timing eller selve produktet som avgjør. Det er prosessen, og den kan læres.
+
+### 1. Build–Measure–Learn
+
+| Tilnærming | Resultat |
+|---|---|
+| Planlegge i månedsvis og bruke tusenvis av timer på produktet | Rigid og risikabelt. Du kan ende med noe ingen vil ha |
+| «Just do it» uten plan | Kaos |
+| Build–Measure–Learn | Korte runder der hver runde gir et svar |
+
+- Det viktigste i en startup er å finne ut hva som er riktig å bygge: hva kundene vil ha og hva de betaler for. Så fort som mulig.
+- Kom raskt gjennom sløyfen, og sats mer på det som virker.
+- Planleggingen går baklengs: bestem først hva du vil lære, så hva du må måle, så hva du må bygge.
+- Det du vil lære formuleres som hypoteser, som så bekreftes eller forkastes.
+
+Hypoteser som virker opplagte i dag, men ikke var det før noen beviste dem:
+
+- Pendlere vil bestille mat fra bilen.
+- Folk er villige til å montere møblene sine selv hjemme (IKEA).
+- Folk er villige til å betale månedlig for ubegrenset strømming av musikk (Spotify).
+
+### 2. Alt er et eksperiment
+
+- Lær så raskt som mulig om kundenes behov og betalingsvilje. Måten å gjøre det empirisk på er eksperimenter med ekte eller mulige kunder.
+- Observer, ikke spør. Kunder vet ofte ikke hva de vil ha, men viser det når de får noe konkret foran seg.
+- Resultatet er validert læring (*validated learning*): kunnskap bevist med atferd, ikke antatt.
+- Spør alltid først: må vi bygge noe i det hele tatt?
+- Enkleste eksperiment: en nettside med et løfte, for eksempel «øk sjansen for match med 500 %». Kjøp litt trafikk med annonser, og se hvor mange som melder seg på.
+- Hvis det virker: bygg en MVP (*minimum viable product*).
+
+| | Sløsing (*waste*) er |
+|---|---|
+| Lean-produksjon, fra japansk bilindustri | Alt som ikke skaper verdi for kunden |
+| Lean startup | Alt som ikke fører til validert læring |
+
+- Derfor *minimum*: bare de viktigste funksjonene, og bare så polert som trengs for å teste hypotesen.
+- Er du flau over det du slipper til kundene, er du på rett spor.
+
+### 3. Typer MVP
+
+| Type | Hva | Eksempel |
+|---|---|---|
+| **Video-MVP** | Vis produktet i en video før kundene kan bruke det | Dropbox: Drew Houston la ut en demo-video i nettmiljøer for teknisk interesserte. Ventelisten gikk fra 5 000 til 75 000 over natten |
+| **Concierge-MVP** | Lever tjenesten manuelt til én eller noen få kunder, tilpasset hver enkelt. Utvid og automatiser først når du vet at du løser problemet | Food on the Table (eksempelet i boka) |
+| **Wizard of Oz-MVP** | Utad ser det ut som avansert teknologi. Bak forhenget gjør mennesker jobben | Aardvark: søketjeneste for subjektive spørsmål. Ansatte håndterte henvendelsene manuelt til de visste at folk ville ha produktet |
+
+### 4. Tre vekstmotorer
+
+Når det er bekreftet at produktet skaper verdi, er det tid for å fokusere på vekst.
+
+| Motor | Veksten kommer av | Virker når |
+|---|---|---|
+| **Sticky** | At kundene blir værende | Tilgangen på nye kunder er større enn frafallet (*churn*) |
+| **Viral** | At kunder drar med seg nye kunder gjennom vanlig bruk | Hver kunde i snitt gir mer enn én ny kunde |
+| **Betalt** | Annonsering og salg | En kunde er verdt mer over tid (LTV) enn det koster å skaffe den (CAC) |
+
+Satse på én motor om gangen.
+
+_Notatene fra sammendraget stoppet ved overskriften. Tabellen er fylt inn fra boka._
+
 ## Sjekkliste før noe bygges
 
 1. Hvilket problem løser vi, hvilket mål (OKR) hører det til, og hvordan måler vi at det er løst?
@@ -92,4 +157,5 @@ Lederen gir målet og konteksten. Teamet finner løsningen og tar eierskap til r
 3. Brukbarhet: har ekte brukere prøvd en prototype?
 4. Gjennomførbarhet: har utviklerne sett på det tidlig, ikke først ved sprintstart?
 5. Forretning: er juss, økonomi og salg hørt?
-6. Hva er den billigste testen som kan vise at vi tar feil?
+6. Må vi bygge noe i det hele tatt for å finne det ut?
+7. Hva er den billigste testen som kan vise at vi tar feil?
