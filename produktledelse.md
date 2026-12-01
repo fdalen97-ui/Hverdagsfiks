@@ -49,6 +49,36 @@ Eksempel: «Vi må redusere onboarding-tiden fra 3 til 2 dager.» Hvordan det l�
 
 Ownership: teamet eier både løsningen og resultatet. Uten ansvar for resultatet blir det bare en bestilling med penere navn.
 
+## Retning: mission, visjon, strategi og mål
+
+Produktlederens jobb er å sette retning og gi kontekst, ikke å bestemme løsningen. Teamet kan bare ta eierskap til et problem når de vet hvorfor det er viktig.
+
+| Nivå | Spørsmålet | Kjennetegn |
+|---|---|---|
+| **Mission** | Hvorfor finnes vi? Hva er målet vårt? | Kort, varig og lett å huske |
+| **Visjon** | Hvordan ser det ut i fremtiden når vi har lykkes? | En historie om fremtiden som folk vil være med på |
+| **Strategi** | Hvordan kommer vi dit? | Valg og rekkefølge: hva gjør vi først, og hva lar vi ligge |
+| **Mål (OKR)** | Hva skal dette teamet oppnå nå? | Målbart resultat, vanligvis per kvartal |
+
+- Mission og visjon handler om historien. Uten en god historie blir målene bare tall.
+- Strategi handler også om når: få ting om gangen, i riktig rekkefølge.
+- Strategien sier hva som skal løses. Metodikken (prototyping og testing, se over) er hvordan teamet jobber seg frem til løsningen.
+
+### OKR: Objectives and Key Results
+
+- **Objective:** hva vi vil oppnå, formulert som et problem å løse.
+- **Key results:** hvordan vi ser at vi har lykkes. Målbart, og et resultat, ikke en aktivitet.
+
+Eksempel for onboarding-teamet:
+
+| | |
+|---|---|
+| Objective | Nye kunder kommer raskt i gang |
+| Key result | Onboarding-tiden ned fra 3 til 2 dager |
+| Ikke et key result | «Lansere ny onboarding-veiviser». Det er en leveranse, ikke et resultat |
+
+Lederen gir målet og konteksten. Teamet finner løsningen og tar eierskap til resultatet.
+
 ## Teamet
 
 - Tverrfaglig og fast: produktleder, designer, utviklere (frontend og backend) og test/QA.
@@ -57,7 +87,7 @@ Ownership: teamet eier både løsningen og resultatet. Uten ansvar for resultate
 
 ## Sjekkliste før noe bygges
 
-1. Hvilket problem løser vi, og hvordan måler vi at det er løst?
+1. Hvilket problem løser vi, hvilket mål (OKR) hører det til, og hvordan måler vi at det er løst?
 2. Verdi: hva er beviset for at kundene vil ha det?
 3. Brukbarhet: har ekte brukere prøvd en prototype?
 4. Gjennomførbarhet: har utviklerne sett på det tidlig, ikke først ved sprintstart?
