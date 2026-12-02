@@ -265,6 +265,14 @@ Enkelte forretningsmodeller fungerer bare med en kombinasjon av flere verdiforsl
 
 _Notatene stoppet her._
 
+## Hva har vi lært
+
+- **Kundeprofilen:** bruk den til å vise hva som er viktig for kundene, med konkrete jobber, goder og vondter. Del den med resten av organisasjonen som et handlingsrettet dokument på én side, så alle får samme forståelse av kunden. Bruk den som resultattavle: finnes de antatte jobbene, vondtene og godene faktisk når du snakker med ekte kunder?
+- **Verdikartet:** viser hvordan produktene og tjenestene lindrer vondter og skaper goder.
+- **Harmoni:** verdiforslaget treffer det kundene faktisk er opptatt av. Se de tre stadiene over.
+
+Neste del av boka, om utforming og prototyper, ligger i [value-proposition-design-utforming.md](value-proposition-design-utforming.md).
+
 ## Egen bruk
 
 Mitt eget utkast til kundeprofil og verdikart for takstingeniører og takstmenn ligger i [verdiforslag-takst.md](verdiforslag-takst.md), sammen med en harmonisjekk av de to.

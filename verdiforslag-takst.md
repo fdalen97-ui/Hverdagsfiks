@@ -63,6 +63,24 @@ Løsningen skal lindre:
 
 - Skaper verdi effektivt og med høy kvalitet.
 
+## Verdiforslaget i én setning
+
+Første forsøk på en improvisasjon, se malen i [value-proposition-design-utforming.md](value-proposition-design-utforming.md):
+
+> Vår tekniske løsning hjelper takstingeniører som ønsker å effektivisere og levere høy kvalitet, ved å redusere tiden som går til rapportskriving og ___ (et kundegode).
+
+Feltet for kundegodet er ikke fylt ut ennå. Kandidater fra kundeprofilen: høyere kvalitet enn dagens løsning, eller rapporter som holder hvis det blir rettssak.
+
+## Kundeinnsikt
+
+Fra teknikkene under «Forstå kundene» i [value-proposition-design-utforming.md](value-proposition-design-utforming.md). Oppgavene står i [todo.md](todo.md).
+
+- **Antakelse:** det som holder takstingeniørene våkne om natten er kanskje rapportene.
+- **Søkeord å sjekke:** rapportskriving, heve kvaliteten, dokumentasjon, tar tid.
+- **Daglig kundekontakt:** de typiske problemene, altså de vanligste spørsmålene, klagene og forespørslene. Dette må til Sigurd, og vi bør ha det klart på sikt.
+- **Intervjuer:** ikke nevn løsningen for tidlig. Spør «hva er de viktigste utfordringene dere sliter med?». Gjelder både denne løsningen og beredskapsløsningen.
+- **Mønstre:** undersøk hva som er likt og ulikt mellom kundene, og hva som skiller seg ut.
+
 ## Salg
 
 - Ledere og takstingeniører er to typer kunder i samme bedrift: kjøpere og brukere. Vurder å selge på ulik måte til dem.
@@ -149,3 +167,4 @@ Boka sjekker bare smertestillende og oppturer. Koblingen under er min, for å se
 6. Ranger jobber, vondter og goder, og produktene etter relevans.
 7. Lag en egen profil for ledere, og et eget lerret for beredskap.
 8. Kartlegg B2B-rollene i et takstfirma, se «Kundeprofiler i B2B» i [value-proposition-design.md](value-proposition-design.md). Takstingeniørene er sluttbrukere. Hvem er økonomisk kjøper, beslutningstaker, anbefaler, påvirker og mulig sabotør?
+9. Mål verdiforslaget mot de ti egenskapene i [value-proposition-design-utforming.md](value-proposition-design-utforming.md).
