@@ -1,10 +1,10 @@
-# Value Proposition Design: kundeprofilen
+# Value Proposition Design: kundeprofil og verdikart
 
 Sist oppdatert: 2026-12-02
 
 Notater fra *Value Proposition Design* (Alexander Osterwalder med flere), norsk utgave. Kundeprofilen beskriver en kundegruppe med tre ting: jobbene de prøver å få gjort, vondtene som plager dem, og godene de ønsker seg.
 
-Kundeprofilen er den ene halvdelen av verdiforslagslerretet (*Value Proposition Canvas*). Den andre halvdelen beskriver hvordan produktet svarer på jobbene, lindrer vondtene og skaper godene. Verktøyet hører til verdirisikoen i [produktledelse.md](produktledelse.md): vil kundene faktisk ha dette?
+Kundeprofilen er den ene halvdelen av verdiforslagslerretet (*Value Proposition Canvas*). Den andre halvdelen er verdikartet: produkter og tjenester, smertestillende og oppturer. Verktøyet hører til verdirisikoen i [produktledelse.md](produktledelse.md): vil kundene faktisk ha dette?
 
 ## Kundejobber
 
@@ -74,7 +74,7 @@ Goder er resultatene og fordelene kundene ønsker seg: funksjonell nytte, sosial
 | **Uventede** | Går utover både forventninger og ønsker. Kunden nevner dem ikke selv om du spør | Berøringsskjerm og App Store, før Apple gjorde dem vanlige |
 
 - **Godenes relevans:** goder kan oppleves som helt vesentlige eller bare kjekke å ha.
-- **Konkretiser godene.** Sier kunden «bedre resultater», spør hvor stor forbedring de forventer eller drømmer om. Da kan du notere «ville vært fantastisk å øke resultatet med mer enn x». Når du vet hvordan kunden måler godene, kan du utforme bedre svar på dem i verdiforslaget.
+- **Konkretiser godene.** Sier kunden «bedre resultater», spør hvor stor forbedring de forventer eller drømmer om. Da kan du notere «ville vært fantastisk å øke resultatet med mer enn x». Når du vet hvordan kunden måler godene, kan du utforme bedre oppturer i verdiforslaget.
 
 ### Spørsmål for å finne goder
 
@@ -142,50 +142,76 @@ Mål: vise hva som er viktig for kundene i et format som kan deles. Resultatet e
 | Avdekke for få jobber, goder og vondter | En god kundeprofil er full av gule lapper. Kartlegg alle viktige jobber, ekstreme vondter og vesentlige goder |
 | Være for vag | Gjør det håndgripelig. Ikke «lønnsøkning», men hvor stor økning. Ikke «tar for lang tid», men hvor lenge som er for lenge |
 
-## Egen kundeprofil: takstingeniører og takstmenn
+### To grep for å komme i gang
 
-Første utkast, laget som øvelsen over. Alt her er antakelser som må testes i kundeintervjuer.
+- **Skriv goder og vondter som motsetninger.** Er jobben «tjene mer penger», begynn med «lønnsøkning» under goder og «redusert lønn» under vondter. Finn så ut hvor mye mer kunden må tjene for at det skal føles som et gode, og hvor stor nedgang som oppleves som en vondt.
+- **Legg til hindringer og risikoer under vondter.** Hindring: «arbeidsgiveren gir aldri lønnspålegg». Risiko ved at jobben ikke blir gjort: «vi har kanskje ikke råd til å støtte barnas studier».
+- **Spør «hvorfor» flere ganger.** Hvorfor lære et fremmedspråk? Kanskje for å forbedre CV-en. Hvorfor forbedre CV-en? Kanskje for å tjene mer penger. Ikke gi deg før du forstår de underliggende jobbene som driver kunden.
 
-Dagens prosess hos kunden: bilder og rapporter punches inn manuelt.
+## Verdikartet
 
-### Jobber
+Verdikartet er den andre halvdelen av lerretet. Det beskriver hva du tilbyr, og hvordan det lindrer vondtene og skaper godene i kundeprofilen.
 
-- Styrke kompetansen og fremme karrieren. Vi må vise at vi er opptatt av deres interesser, altså at de blir mer ressurssterke, og få det tydeligere frem.
-- Fremstå i godt lys. Det krever en god kultur for hvordan dette fremmes.
-- Føle seg trygg på å ta avgjørelser.
-- Redusere risiko og øke kvalitet.
-- Overbevise andre om en foretrukket metode. Det må være lett.
-- Holde seg ajour med det siste i fagfeltet.
+### Produkter og tjenester
 
-### Goder
+- En liste over alt verdiforslaget bygger på. Tenk på den som et utstillingsvindu.
+- Produkter og tjenester skaper ikke verdi på egen hånd, bare i forhold til et konkret kundesegment og dets jobber, goder og vondter.
+- Listen kan også ha støttetilbud som hjelper kunden i rollene som kjøper (sammenligne, bestemme seg, kjøpe), medskaper (bidra til utformingen) og overfører (bli kvitt produktet).
+- Relevans: noen produkter og tjenester er vesentlige for verdiforslaget, andre er bare kjekke å ha.
 
-- Sparer vesentlig tid.
-- Høyere kvalitet enn dagens løsning.
-- Lettere og mindre kronglete enn dagens prosess.
-- Gir resultater, helst en rask og god gevinst.
-- Tydelige indikatorer som måler fremdriften.
-- Hjelp når man står fast: man ser hvor man er i prosessen, og får hjelp videre.
-- Aksept fra ledelsen. Bør komme tidlig i budskapet når vi selger inn.
-- Morsomt å bruke, fører til bedre samarbeid, og man føler seg trygg på bruken.
+| Type | Eksempler |
+|---|---|
+| Fysiske | Produserte varer |
+| Immaterielle | Opphavsrett, og tjenester som kundeservice etter salg |
+| Digitale | Nedlastet musikk, anbefalinger på nett |
+| Finansielle | Investeringsfond, forsikring, finansiering av et kjøp |
 
-### Vondter
+### Smertestillende
 
-- Har ikke tid i en travel hverdag.
-- Løsningen gir ikke nok tidsbesparelse eller kvalitetsheving.
-- Ledelsen skjønner ikke poenget.
+- Beskriver nøyaktig hvordan produktene og tjenestene lindrer konkrete kundevondter: det som irriterer kunden før, under og etter jobben, eller hindrer dem i å få den gjort.
+- Gode verdiforslag konsentrerer seg om vondter som betyr noe, særlig de ekstreme.
+- Du trenger ikke et smertestillende for hver vondt. Ingen verdiforslag klarer det. De beste lindrer noen få vondter spesielt godt.
+- Skill mellom vesentlige smertestillende og de som bare er kjekke å ha.
 
-### Vår egen risiko
+Kan produktene og tjenestene:
 
-- Vi lager noe de ikke vil ha, ikke trenger, eller ikke ser ti ganger verdien av. Dette er verdirisikoen i [produktledelse.md](produktledelse.md), og tigangeren fra [zero-to-one.md](zero-to-one.md).
+1. Spare kunden for tid, penger eller innsats?
+2. Fjerne frustrasjoner, irritasjoner og annet som gir hodepine?
+3. Fikse løsninger som ikke fungerer godt nok, med nye funksjoner, bedre ytelse eller høyere kvalitet?
+4. Gjøre oppgavene enklere og fjerne hindringer?
+5. Fjerne negative sosiale konsekvenser, som tap av ansikt, makt, tillit eller status?
+6. Fjerne risikoer kunden frykter: økonomiske, sosiale eller teknologiske?
+7. Hjelpe kunden å sove bedre om natten ved å dempe bekymringer?
+8. Begrense vanlige feil ved å hjelpe kunden å bruke løsningen riktig?
+9. Fjerne barrierer mot å ta løsningen i bruk: lavere eller ingen investering på forhånd, flatere læringskurve?
 
-### Innspill fra gjennomgangen av vanlige feil
+### Oppturer
 
-- Vurder om vi skal selge på en annen måte til ledere enn til takstingeniører. Det er to typer kunder i samme bedrift: kjøpere og brukere.
-- Å fremstå i godt lys er viktig, og kan bety mer enn selve den tekniske løsningen.
+- Beskriver hvordan produktene og tjenestene skaper kundegoder: resultater og fordeler kunden forventer, ønsker eller blir overrasket over. Det gjelder funksjonell nytte, sosiale fordeler, positive følelser og kostnadsbesparelser.
+- Oppturene trenger ikke dekke alle godene i kundeprofilen. Legg vekt på dem som er aktuelle for kunden, og der produktene og tjenestene har størst gjennomslag.
 
-### Forslag til neste runde
+Kan produktene og tjenestene:
 
-1. Legg til de funksjonelle jobbene. Utkastet har mest de sosiale og emosjonelle jobbene fra bokas eksempel, men ikke selve arbeidet en takstingeniør skal ha gjort.
-2. Sett tall på godene og vondtene. Hvor mange minutter per rapport er «vesentlig tid»? Hva betyr «høyere kvalitet» for dem?
-3. Ranger jobbene, vondtene og godene.
-4. Lag en egen profil for ledere, siden de er kjøpere og ikke brukere.
+1. Gi besparelser som gleder kunden: tid, penger og innsats?
+2. Gi resultater kunden forventer, eller som overgår forventningene: kvalitet, mer av noe eller mindre av noe?
+3. Gi bedre resultater enn dagens verdiforslag, med konkrete funksjoner, ytelse og kvalitet?
+4. Gjøre arbeid og privatliv enklere: bedre nytteverdi, tilgjengelighet, flere tjenester, lavere eierkostnader?
+
+_Notatene har de fire første spørsmålene. Resten speiler spørsmål 5–9 under kundegoder._
+
+### Øvelse: kartlegg hvordan produktene og tjenestene skaper verdi
+
+Mål: beskrive i detalj hvordan produktene og tjenestene skaper verdi. Resultatet er et kart over verdiskapingen på én side.
+
+- De beste verdiforslagene konsentrerer seg om jobbene, vondtene og godene som betyr mest for kunden, og dekker dem svært godt. Ikke prøv å ta alle.
+- Hvert smertestillende og hver opptur skal svare på minst én vondt eller ett gode. Ikke før opp produkter og tjenester der.
+- Begynn gjerne med et eksisterende verdiforslag, for eksempel det som retter seg mot kundesegmentet fra forrige øvelse. Har du ikke noe, ta utgangspunkt i hvordan du tenker å skape verdi med en ny idé.
+
+1. List opp produkter og tjenester.
+2. Beskriv smertestillende.
+3. Beskriv oppturer.
+4. Ranger etter hvor viktige de er for kunden.
+
+## Egen bruk
+
+Mitt eget utkast til kundeprofil og verdikart for takstingeniører og takstmenn ligger i [verdiforslag-takst.md](verdiforslag-takst.md).
