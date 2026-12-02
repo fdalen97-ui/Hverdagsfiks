@@ -232,7 +232,38 @@ Harmoni (*fit*) oppstår når kundene lar seg begeistre av verdiforslaget. Det s
 
 ### Tre typer harmoni
 
-_Notatene stoppet ved overskriften. I boka er de tre: harmoni mellom problem og løsning (på papiret), mellom produkt og marked (i markedet), og i forretningsmodellen (i banken)._
+Harmoni går ut på å utforme verdiforslag rundt produkter og tjenester som dekker jobbene, godene og vondtene kundene virkelig er opptatt av. Harmoni mellom det selskapet kan tilby og det kunden ønsker seg er grunnleggende for et vellykket verdiforslag. Den oppstår på tre stadier.
+
+| Stadium | Hvor | Oppstår når du har bevis for at |
+|---|---|---|
+| **Problem–løsning** | På papiret | Kundene er opptatt av visse jobber, goder og vondter, og du har utformet et verdiforslag som dekker dem |
+| **Produkt–marked** | I markedet | Produktene, smertestillende og oppturene faktisk skaper kundeverdi og får gjennomslag i markedet |
+| **Forretningsmodell** | I banken | Verdiforslaget kan bygges inn i en lønnsom og skalerbar forretningsmodell |
+
+Et godt verdiforslag uten en god forretningsmodell kan bety at den økonomiske suksessen lar vente på seg, eller at alt går i vasken. Ingen verdiforslag, uansett hvor godt, overlever uten en solid forretningsmodell.
+
+## Kundeprofiler i B2B
+
+Når en bedrift selger til en annen bedrift, er det som regel flere interessenter med når produktet skal undersøkes, vurderes, kjøpes og brukes. Hver av dem har sin egen profil med egne jobber, goder og vondter, og hver av dem kan dreie kjøpsavgjørelsen den ene eller andre veien.
+
+Finn de viktigste interessentene, og sett opp ett verdiforslagslerret for hver. Du får da et samlet verdiforslag for bedriften som segment, og separate verdiforslag for interessentene inni den. Rollene varierer med bransje og størrelse, men er normalt disse:
+
+| Rolle | Hvem |
+|---|---|
+| **Påvirkere** | Personer eller grupper med meninger som teller, og som beslutningstakerne kanskje lytter til, også uformelt |
+| **Anbefalere** | De som står for undersøkelsen og vurderingen, og kommer med en formell anbefaling for eller mot kjøp |
+| **Økonomiske kjøpere** | De som har ansvar for budsjettet og gjør selve kjøpet. Opptatt av økonomiske resultater og virkningen på budsjettet |
+| **Beslutningstakere** | De som til syvende og sist har ansvaret for valget av produkt eller tjeneste, og for at det blir bestilt |
+| **Sluttbrukere** | De som faktisk får nytte av produktet. De kan være i kundens egen organisasjon (en produsent som kjøper programvare til designerne sine) eller kundens egne kunder (en produsent som kjøper databrikker til smarttelefoner den selger videre) |
+| **Sabotører** | Personer eller grupper som kan hindre eller spore av prosessen med å undersøke, vurdere og kjøpe |
+
+**Splitt opp familien.** Det samme gjelder forbrukere. Når en familie kjøper en spillkonsoll, er det flere personer i de samme rollene: en som betaler, en som påvirker, en som bestemmer, og de som bruker den.
+
+## Flerstemt harmoni
+
+Enkelte forretningsmodeller fungerer bare med en kombinasjon av flere verdiforslag til flere kundesegmenter.
+
+_Notatene stoppet her._
 
 ## Egen bruk
 

@@ -148,3 +148,4 @@ Boka sjekker bare smertestillende og oppturer. Koblingen under er min, for å se
 5. Sett tall på godene og vondtene. Hvor mange minutter tar en rapport i dag, og hvor mange må spares for at det er «vesentlig»? Tallene er også svaret på tvilen om at løsningen ikke gir nok.
 6. Ranger jobber, vondter og goder, og produktene etter relevans.
 7. Lag en egen profil for ledere, og et eget lerret for beredskap.
+8. Kartlegg B2B-rollene i et takstfirma, se «Kundeprofiler i B2B» i [value-proposition-design.md](value-proposition-design.md). Takstingeniørene er sluttbrukere. Hvem er økonomisk kjøper, beslutningstaker, anbefaler, påvirker og mulig sabotør?
