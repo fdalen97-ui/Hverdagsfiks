@@ -63,6 +63,14 @@ Løsningen skal lindre:
 
 - Skaper verdi effektivt og med høy kvalitet.
 
+## Verdiforslaget i én setning
+
+Første forsøk på en improvisasjon, se malen i [value-proposition-design-utforming.md](value-proposition-design-utforming.md):
+
+> Vår tekniske løsning hjelper takstingeniører som ønsker å effektivisere og levere høy kvalitet, ved å redusere tiden som går til rapportskriving og ___ (et kundegode).
+
+Feltet for kundegodet er ikke fylt ut ennå. Kandidater fra kundeprofilen: høyere kvalitet enn dagens løsning, eller rapporter som holder hvis det blir rettssak.
+
 ## Salg
 
 - Ledere og takstingeniører er to typer kunder i samme bedrift: kjøpere og brukere. Vurder å selge på ulik måte til dem.
