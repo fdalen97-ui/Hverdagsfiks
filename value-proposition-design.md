@@ -212,6 +212,28 @@ Mål: beskrive i detalj hvordan produktene og tjenestene skaper verdi. Resultate
 3. Beskriv oppturer.
 4. Ranger etter hvor viktige de er for kunden.
 
+## Harmoni
+
+Harmoni (*fit*) oppstår når kundene lar seg begeistre av verdiforslaget. Det skjer når du tar deg av viktige jobber, lindrer ekstreme vondter og skaper vesentlige goder som kundene bryr seg om.
+
+- Harmoni er vanskelig å finne og vanskelig å holde på. Å prøve å oppnå den er selve kjernen i å utforme verdiforslag.
+- Kundene ønsker seg mange goder. Konsentrer deg om dem som betyr mest og gjør størst utslag.
+- Kundene har mange vondter, og ingen organisasjon kan behandle alle. Konsentrer deg om dem som betyr mest, og som ikke blir godt nok behandlet i dag.
+- Boka gjorde det samme med sitt eget verdiforslag: den tar for seg noen av de viktigste jobbene, vondtene og godene til leserne, ikke alle.
+
+### Øvelse: kontroller harmonien
+
+1. Hent frem verdikartet og kundeprofilen.
+2. Gå gjennom smertestillende og oppturer én for én, og sjekk om hver av dem stemmer med en jobb, en vondt eller et gode.
+3. Merk av dem som stemmer.
+
+- Stemmer et smertestillende eller en opptur ikke med noe, skaper den kanskje ikke kundeverdi.
+- Det gjør ingenting om du ikke har dekket alle vondter og goder. Du rekker ikke alle.
+
+### Tre typer harmoni
+
+_Notatene stoppet ved overskriften. I boka er de tre: harmoni mellom problem og løsning (på papiret), mellom produkt og marked (i markedet), og i forretningsmodellen (i banken)._
+
 ## Egen bruk
 
-Mitt eget utkast til kundeprofil og verdikart for takstingeniører og takstmenn ligger i [verdiforslag-takst.md](verdiforslag-takst.md).
+Mitt eget utkast til kundeprofil og verdikart for takstingeniører og takstmenn ligger i [verdiforslag-takst.md](verdiforslag-takst.md), sammen med en harmonisjekk av de to.

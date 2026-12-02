@@ -85,10 +85,66 @@ Svarene under gjelder beredskap, ikke takstingeniører. Etter bokas regel skal h
 | Bedre resultater enn dagens verdiforslag? | Ja, og mer forutsigbart |
 | Enklere arbeidshverdag? | Ja: forutsigbarheten og analysetjenesten |
 
+## Harmonisjekk: stemmer verdikartet med kundeprofilen?
+
+Gjort som øvelsen «kontroller harmonien» i [value-proposition-design.md](value-proposition-design.md). Sjekket 2026-12-02 mot utkastet over.
+
+Kort svar: kjernen stemmer. Tid, kvalitet og risiko er dekket fra begge sider. Det som mangler er godene utover tid og kvalitet, alt som gjelder ledelsen, og de sosiale jobbene.
+
+### Fra verdikartet til kundeprofilen
+
+Alle fem smertestillende og oppturer stemmer med noe i kundeprofilen. Ingen av dem er uten kundeverdi.
+
+| I verdikartet | Stemmer med | Harmoni |
+|---|---|---|
+| Smertestillende: rapportene tar altfor lang tid | Vondt: rapportene tar altfor lang tid. Vondt: har ikke tid i en travel hverdag. Gode: sparer vesentlig tid | Ja |
+| Smertestillende: kvaliteten er lav | Vondt: kvaliteten på rapportene er lav. Gode: høyere kvalitet enn dagens løsning. Jobb: redusere risiko og øke kvalitet | Ja |
+| Smertestillende: risikoen for rettssak | Vondt: rettssak i etterkant. Jobb: redusere risiko. Jobb: føle seg trygg på å ta avgjørelser | Ja |
+| Smertestillende: tung brukerreise | Gode: lettere og mindre kronglete. Gode: morsomt å bruke | Delvis. Stemmer med goder, men ingen vondt i profilen sier at dagens prosess er tung |
+| Opptur: skaper verdi effektivt og med høy kvalitet | Gode: sparer vesentlig tid. Gode: høyere kvalitet. Gode: rask og god gevinst | Ja, men for vag. Den sier hva, ikke hvordan |
+
+### Fra kundeprofilen til verdikartet
+
+Dette står i kundeprofilen uten at noe i verdikartet svarer på det.
+
+| I kundeprofilen | Dekket | Kommentar |
+|---|---|---|
+| Gode: tydelige indikatorer som måler fremdriften | Nei | Du kalte dette viktig |
+| Gode: hjelp når man står fast | Nei | Henger sammen med punktet over: se hvor man er i prosessen |
+| Gode: aksept fra ledelsen. Vondt: ledelsen skjønner ikke poenget | Nei | Det finnes salgsargumenter, men ingenting i verdikartet. Hører hjemme i et eget lerret for ledere |
+| Gode: bedre samarbeid og trygghet på bruken | Nei | Ingenting i verdikartet handler om samarbeid eller opplæring |
+| Vondt: gir ikke nok tidsbesparelse eller kvalitetsheving | Nei | Dette er tvil om løsningen. Den lindres bare med bevis, altså tall fra ekte bruk |
+| Jobb: fremstå i godt lys | Indirekte | Bedre rapporter gir dette, men det står ikke i verdikartet. Du kalte dette viktig |
+| Jobb: overbevise andre om en foretrukket metode | Indirekte | Wow-faktoren hjelper, men er ikke beskrevet som opptur |
+| Jobb: styrke kompetansen og fremme karrieren | Nei | Ligger langt fra produktet |
+| Jobb: holde seg ajour med det siste i fagfeltet | Nei | Ligger langt fra produktet |
+
+### Produktene
+
+Boka sjekker bare smertestillende og oppturer. Koblingen under er min, for å se hvilke produkter som bærer hva.
+
+| Produkt | Bærer |
+|---|---|
+| Automatisk rapportskriving | Tid og kvalitet |
+| Taleopptak | Tid og kvalitet |
+| Automatisk tagging og beskrivelse av bilder | Tid |
+| Sammenstilling av bilder og video | Kvalitet, og dokumentasjon hvis det blir rettssak |
+| Datainnsamling | Tid |
+| Smartbriller | Ingenting ennå. Ingen vondt eller gode i profilen peker på dette |
+
+### Hva sjekken sier
+
+- **Kjernen holder.** De tre sterkeste vondtene (tid, kvalitet, rettssak) har hvert sitt smertestillende, og fem av seks produkter bærer minst ett av dem.
+- **Godesiden er tynn.** Én vag opptur skal dekke åtte goder. To goder du selv kalte viktige, fremdriftsindikatorer og det å fremstå i godt lys, er ikke dekket direkte.
+- **Ledelsen mangler helt i verdikartet.** Det bekrefter innspillet om at ledere og takstingeniører trenger hvert sitt lerret.
+- **Du trenger ikke dekke alt.** Boka sier at gode verdiforslag lindrer noen få vondter spesielt godt. Kompetanse, karriere og det å holde seg ajour kan trygt stå udekket.
+
 ## Forslag til neste runde
 
 1. Legg til de funksjonelle jobbene i kundeprofilen. Rapportskriving og dokumentasjon er tydelig kjernen, men står ikke som jobb ennå.
-2. Skriv smertestillende som «hvordan», koblet til én vondt hver. For eksempel taleopptak og automatisk rapportskriving mot «rapportene tar altfor lang tid».
-3. Sett tall på godene og vondtene. Hvor mange minutter tar en rapport i dag, og hvor mange må spares for at det er «vesentlig»?
-4. Ranger jobber, vondter og goder, og produktene etter relevans.
-5. Lag en egen profil for ledere, og et eget lerret for beredskap.
+2. Skriv smertestillende og oppturer som «hvordan», koblet til én vondt eller ett gode hver. For eksempel taleopptak og automatisk rapportskriving mot «rapportene tar altfor lang tid».
+3. Bestem hva som bevisst ikke skal dekkes, og stryk det fra verdiforslaget.
+4. Vurder om fremdriftsvisning og hjelp underveis skal inn i verdikartet. Det er et viktig gode uten dekning.
+5. Sett tall på godene og vondtene. Hvor mange minutter tar en rapport i dag, og hvor mange må spares for at det er «vesentlig»? Tallene er også svaret på tvilen om at løsningen ikke gir nok.
+6. Ranger jobber, vondter og goder, og produktene etter relevans.
+7. Lag en egen profil for ledere, og et eget lerret for beredskap.
