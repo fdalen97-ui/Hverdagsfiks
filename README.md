@@ -7,6 +7,11 @@ Personlige notater og beslutningsstøtte.
 - [Bil: Toyota Aygo 2008](bil.md) – feilsøking, bremsejobb, bestillingsliste, ordliste
 - [Mat: hva jeg bør spise mer av](mat.md) – næringstette matvarer, smoothie-oppskrifter, Oda-varer
 - [Bøker: leseliste](bøker.md) – selvutvikling, leserekkefølge, Goodreads
+- [Produktledelse: produktrisiko, empowered teams og lean startup](produktledelse.md) – de fire risikoene, prototyping og testing, mission, strategi og OKR, build–measure–learn, MVP-typer, vekstmotorer og pivot
+- [Value Proposition Design: kundeprofil og verdikart](value-proposition-design.md) – kundejobber, vondter og goder, verdikartet, harmoni og kundeprofiler i B2B
+- [Eget verdiforslag: takstingeniører og takstmenn](verdiforslag-takst.md) – første utkast til kundeprofil og verdikart
+- [Zero to One](zero-to-one.md) – gå fra 0 til 1, Thiels fire motprinsipper, unngå konkurranse, bygg monopol
+- [Tenke, fort og langsomt](tenke-fort-og-langsomt.md) – System 1 og System 2, gorilla-eksperimentet
 - [Skalljakke til topptur 2027](skalljakke-rapport-2027.md) – rangert analyse av nye og brukte skalljakker
 - [Black Week og sportskampanjer 2026](black-week-2026.md) – kampanjekalender og datert handleplan
 - [Pristracker](pristracker/README.md) – automatisk prisovervåking + oppsett av Prisjakt- og FINN-varsler ([siste rapport](pristracker/RAPPORT.md))
