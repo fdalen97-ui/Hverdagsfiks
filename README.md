@@ -8,7 +8,7 @@ Personlige notater og beslutningsstøtte.
 - [Mat: hva jeg bør spise mer av](mat.md) – næringstette matvarer, smoothie-oppskrifter, Oda-varer
 - [Bøker: leseliste](bøker.md) – selvutvikling, leserekkefølge, Goodreads
 - [Produktledelse: produktrisiko, empowered teams og lean startup](produktledelse.md) – de fire risikoene, prototyping og testing, mission, strategi og OKR, build–measure–learn, MVP-typer, vekstmotorer og pivot
-- [Value Proposition Design: kundeprofilen](value-proposition-design.md) – kundejobber, vondter og goder, med spørsmål for å avdekke dem
+- [Value Proposition Design: kundeprofilen](value-proposition-design.md) – kundejobber, vondter og goder, vanlige feil, og egen kundeprofil for takstingeniører
 - [Zero to One](zero-to-one.md) – gå fra 0 til 1, Thiels fire motprinsipper, unngå konkurranse, bygg monopol
 - [Tenke, fort og langsomt](tenke-fort-og-langsomt.md) – System 1 og System 2, gorilla-eksperimentet
 - [Skalljakke til topptur 2027](skalljakke-rapport-2027.md) – rangert analyse av nye og brukte skalljakker

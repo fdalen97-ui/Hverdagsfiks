@@ -90,6 +90,102 @@ Goder er resultatene og fordelene kundene ønsker seg: funksjonell nytte, sosial
 
 ## Eksempel: lesere av fagbøker for næringslivet
 
-Boka illustrerer kundeprofilen med potensielle lesere av boka selv. Profilen går med vilje lenger enn jobbene, godene og vondtene som bare handler om å lese bøker.
+Boka illustrerer kundeprofilen med potensielle lesere av boka selv. Profilen går med vilje lenger enn jobbene, godene og vondtene som bare handler om å lese bøker. Den bygger på intervjuer og tusenvis av møter med deltakere på arbeidsmøter.
 
-_Notatene har ikke kommet lenger enn innledningen til eksempelet._
+Du trenger ikke kundekunnskap for å begynne. Sett opp en profil ut fra hvordan du tror kundene er, og bruk den til å forberede kundeintervjuer og teste antakelsene dine.
+
+- **Jobber:** fremstå i godt lys blant kolleger, sjefer og kunder. Lage noe folk vil ha. Styrke kompetansen og fremme karrieren. Overbevise andre om en foretrukket metode. Styrke eller bygge opp virksomheten. Finne, lære og bruke metoder. Formidle og selge ideer. Være trygg på å ta avgjørelser. Samarbeide med eller hjelpe andre. Holde seg oppdatert. Gjøre en god jobb generelt. Vurdere og redusere risiko.
+- **Vondter:** har ikke tid. For mye teori. Lager ting ingen vil ha. Håndtere risiko og usikkerhet. Stagnere i karrieren eller sette den på spill. Oversette metoder til egen kontekst. Utilstrekkelige budsjetter. Arbeide i feil retning. Ledelsen skjønner ikke poenget. Kjedelig innhold som er vanskelig å komme gjennom. Bli forbundet med fiasko. Kaste bort tid på ideer som ikke fungerer. Ingen opplagt måte å bruke metoden på.
+- **Goder:** gir resultater, helst rask gevinst. Tydelige indikatorer som måler fremdriften. Føler seg trygg på bruken. Anerkjennelse fra teamet. Lettfattelig. Hjelp når jeg står fast. Aksept fra ledelsen og teamet. Kontakt med likesinnede. Anvendelige ideer. Kan gi forfremmelse eller lønnsøkning. Verdiforslag som treffer. Enklere å formidle egne ideer tydelig. Bedre samarbeid. Konkrete tips, for eksempel for å redusere risiko.
+
+Bokas råd til profilen:
+
+- Jo mer håndgripelig, desto bedre. «Eksempler fra min egen bransje» er mer konkret enn «aktuelt i min kontekst». Spør kundene hvordan de måler fremgang og fiasko.
+- Har du bare et par gule lapper på profilen, forstår du sannsynligvis ikke kunden godt nok. Avdekk så mange jobber, goder og vondter du kan.
+- Kjenn de sosiale og emosjonelle jobbene, ikke bare de funksjonelle. De funksjonelle er vanligvis mye enklere å finne.
+- Gå dypere enn overflaten. Hvorfor vil kunden «lære nytt»? Kanskje for å innføre nye metoder i organisasjonen. Spør «hvorfor» flere ganger.
+- Se utenfor ditt eget produkt. Ta med både vondter som gjelder produktet («fagbøker er for lange») og andre ekstreme vondter («har ikke tid», «få sjefens oppmerksomhet»).
+
+## Ranger jobber, vondter og goder
+
+| Hva | Skala |
+|---|---|
+| Jobbens betydning | Viktig ↔ uten betydning |
+| Vondtenes alvorlighetsgrad | Ekstrem ↔ moderat |
+| Godenes relevans | Vesentlig ↔ kjekt å ha |
+
+- Preferansene varierer fra kunde til kunde, men du trenger et bilde av hva de fleste prioriterer.
+- Rangeringen avgjør om verdiforslaget dekker det kundene faktisk er opptatt av.
+- Det er greit å begynne med det du selv tror er viktig, så lenge du tester rangeringen til den gjenspeiler kundens ståsted.
+- Forståelsen blir bedre for hver kundekontakt og hvert eksperiment.
+
+## Øvelse: sett deg i kundens sted
+
+Mål: vise hva som er viktig for kundene i et format som kan deles. Resultatet er en kundeprofil på én side, som utgangspunkt for verdiforslaget.
+
+Øv på et eksisterende kundesegment. Jobber du med noe nytt, lag et utkast for segmentet du vil skape verdi for. Last ned kundeprofil-lerretet og finn en bunke gule lapper.
+
+1. Velg kundesegment.
+2. Finn kundejobbene.
+3. Finn vondtene.
+4. Finn godene.
+5. Ranger jobber, vondter og goder.
+
+## Vanlige feil og gode rutiner
+
+| Vanlig feil | God rutine |
+|---|---|
+| Blande flere kundesegmenter i én profil | Lag ett verdiforslagslerret per kundesegment. Selger du til bedrifter, sjekk om du har ulike typer kunder i hver bedrift, for eksempel brukere og kjøpere |
+| Blande jobber og resultater | Jobber er oppgavene kunden vil utføre, problemene de vil løse og behovene de vil dekke. Goder er de konkrete resultatene de vil oppnå, og vondter det de vil unngå eller fjerne |
+| Bare ta med funksjonelle jobber | Sosiale og emosjonelle jobber kan være viktigere enn de synlige, funksjonelle. Å fremstå i godt lys kan bety mer enn en teknisk god løsning |
+| Føre opp jobber, goder og vondter med verdiforslaget i tankene | Gå frem som en antropolog og glem hva du selger. Et fagbokforlag konkurrerer ikke bare med andre bøker, men med rådgivere, videoer, kurs og utdanning |
+| Avdekke for få jobber, goder og vondter | En god kundeprofil er full av gule lapper. Kartlegg alle viktige jobber, ekstreme vondter og vesentlige goder |
+| Være for vag | Gjør det håndgripelig. Ikke «lønnsøkning», men hvor stor økning. Ikke «tar for lang tid», men hvor lenge som er for lenge |
+
+## Egen kundeprofil: takstingeniører og takstmenn
+
+Første utkast, laget som øvelsen over. Alt her er antakelser som må testes i kundeintervjuer.
+
+Dagens prosess hos kunden: bilder og rapporter punches inn manuelt.
+
+### Jobber
+
+- Styrke kompetansen og fremme karrieren. Vi må vise at vi er opptatt av deres interesser, altså at de blir mer ressurssterke, og få det tydeligere frem.
+- Fremstå i godt lys. Det krever en god kultur for hvordan dette fremmes.
+- Føle seg trygg på å ta avgjørelser.
+- Redusere risiko og øke kvalitet.
+- Overbevise andre om en foretrukket metode. Det må være lett.
+- Holde seg ajour med det siste i fagfeltet.
+
+### Goder
+
+- Sparer vesentlig tid.
+- Høyere kvalitet enn dagens løsning.
+- Lettere og mindre kronglete enn dagens prosess.
+- Gir resultater, helst en rask og god gevinst.
+- Tydelige indikatorer som måler fremdriften.
+- Hjelp når man står fast: man ser hvor man er i prosessen, og får hjelp videre.
+- Aksept fra ledelsen. Bør komme tidlig i budskapet når vi selger inn.
+- Morsomt å bruke, fører til bedre samarbeid, og man føler seg trygg på bruken.
+
+### Vondter
+
+- Har ikke tid i en travel hverdag.
+- Løsningen gir ikke nok tidsbesparelse eller kvalitetsheving.
+- Ledelsen skjønner ikke poenget.
+
+### Vår egen risiko
+
+- Vi lager noe de ikke vil ha, ikke trenger, eller ikke ser ti ganger verdien av. Dette er verdirisikoen i [produktledelse.md](produktledelse.md), og tigangeren fra [zero-to-one.md](zero-to-one.md).
+
+### Innspill fra gjennomgangen av vanlige feil
+
+- Vurder om vi skal selge på en annen måte til ledere enn til takstingeniører. Det er to typer kunder i samme bedrift: kjøpere og brukere.
+- Å fremstå i godt lys er viktig, og kan bety mer enn selve den tekniske løsningen.
+
+### Forslag til neste runde
+
+1. Legg til de funksjonelle jobbene. Utkastet har mest de sosiale og emosjonelle jobbene fra bokas eksempel, men ikke selve arbeidet en takstingeniør skal ha gjort.
+2. Sett tall på godene og vondtene. Hvor mange minutter per rapport er «vesentlig tid»? Hva betyr «høyere kvalitet» for dem?
+3. Ranger jobbene, vondtene og godene.
+4. Lag en egen profil for ledere, siden de er kjøpere og ikke brukere.
