@@ -149,3 +149,4 @@ Boka sjekker bare smertestillende og oppturer. Koblingen under er min, for å se
 6. Ranger jobber, vondter og goder, og produktene etter relevans.
 7. Lag en egen profil for ledere, og et eget lerret for beredskap.
 8. Kartlegg B2B-rollene i et takstfirma, se «Kundeprofiler i B2B» i [value-proposition-design.md](value-proposition-design.md). Takstingeniørene er sluttbrukere. Hvem er økonomisk kjøper, beslutningstaker, anbefaler, påvirker og mulig sabotør?
+9. Mål verdiforslaget mot de ti egenskapene i [value-proposition-design-utforming.md](value-proposition-design-utforming.md).
