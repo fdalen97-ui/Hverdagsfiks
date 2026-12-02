@@ -1,6 +1,6 @@
 # To do
 
-Sist oppdatert: 2026-11-26
+Sist oppdatert: 2026-12-02
 
 ## Økonomi
 
@@ -20,6 +20,12 @@ Sist oppdatert: 2026-11-26
 - [ ] **Sjekke opp Google Ads-løsning**
   - Hva skal løses (konto, kampanje, fakturering, oppsett)?
   - Noter funn og neste steg her
+- [ ] **Sjekke søkeord for takstløsningen**
+  - Google søketrender og søkeordplanleggeren: rapportskriving, heve kvaliteten, dokumentasjon, tar tid
+  - Hvor ofte blir de søkt etter? Noter funn i [verdiforslag-takst.md](verdiforslag-takst.md)
+- [ ] **Få de typiske kundeproblemene til Sigurd**
+  - De tre vanligste spørsmålene, klagene og forespørslene fra den daglige kundekontakten
+  - Ha dette klart på sikt
 
 ## Notater
 

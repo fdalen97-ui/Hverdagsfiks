@@ -162,4 +162,81 @@ To vanlige utgangspunkter. Begge kan fungere, avhengig av preferanser og konteks
 
 Begge følger bygg–mål–lær-sløyfen, se [produktledelse.md](produktledelse.md).
 
-_Notatene stoppet ved overskriftene til de to øvelsene: «teknologi på jakt etter jobber» og «identifiser verdifulle jobber»._
+_Notatene hopper over de to øvelsene som følger i boka: «teknologi på jakt etter jobber» og «identifiser verdifulle jobber»._
+
+## Forstå kundene
+
+Å forstå kundens situasjon er helt vesentlig for å lage gode verdiforslag. Bruk en god blanding av de seks teknikkene.
+
+| Teknikk | Hva du gjør | Fordel | Ulempe |
+|---|---|---|---|
+| **Datadetektiven** | Bygger videre på det som finnes: skrivebordsundersøkelser, rapporter og kundedata du allerede har. Ser også utenfor egen bransje, etter paralleller, motsetninger og tilstøtende områder | Godt utgangspunkt for videre undersøkelser | Statiske opplysninger fra en annen kontekst |
+| **Journalisten** | Snakker med potensielle kunder | Rask og enkel måte å komme i gang på | Kunden vet ikke alltid hva de vil, og faktisk atferd kan avvike fra svarene |
+| **Antropologen** | Observerer potensielle kunder i den virkelige verden: hvilke jobber de legger vekt på, hvordan de får dem gjort, og hvilke vondter og goder som viser seg | Nøytrale data om faktisk atferd | Vanskelig å få innsikt i forbindelse med nye ideer |
+| **Imitatoren** | Er kunden selv. Bruker produktene og tjenestene aktivt, og går en dag eller to i kundens sko | Førstehåndserfaring med jobbene, godene og vondtene | Ikke alltid representativt for den ekte kunden, og ikke alltid mulig |
+| **Medskaperen** | Tar kunden med i verdiskapingen, og utforsker og utvikler nye ideer sammen med dem | Nærheten gir mer inngående innsikt | Kan ikke alltid generaliseres til alle kundesegmenter |
+| **Forskeren** | Får kunden til å delta i et eksperiment, vitende eller ei, og lærer av resultatet | Faktabasert innsikt i ekte atferd. Fungerer spesielt godt med nye ideer | Kan være vanskelig i etablerte organisasjoner med strenge regler |
+
+### Datadetektiven: begynn med det du har
+
+De som lager verdiforslag har aldri hatt lettere tilgang til informasjon, både i og utenfor egen bedrift. Bruk kildene som springbrett for kundeinnsikten.
+
+| Kilde | Oppgave |
+|---|---|
+| Google søketrender | Sammenlign tre søkeord som står for tre forskjellige trender knyttet til ideen |
+| Googles søkeordplanlegger | Finn de mest brukte søkeordene knyttet til ideen, og hvor ofte de blir søkt etter |
+| Offentlige data, som folketellinger og Verdensbanken | Finn offentlige opplysninger som er relevante for ideen og ligger på nettet |
+| Forskningsrapporter fra tredjepart | Finn tre lett tilgjengelige rapporter å bygge på |
+| Analyse av sosiale medier | Finn de mest innflytelsesrike aktørene knyttet til varemerket, og de ti oftest nevnte positive og negative kommentarene |
+| Kundebehandling (CRM) | Før opp de tre vanligste spørsmålene, klagene og forespørslene fra den daglige kundekontakten, for eksempel kundestøtte |
+| Sporing på eget nettsted | Før opp de tre viktigste veiene kundene kommer til nettstedet. Finn de ti mest og minst populære sidene |
+| Datautvinning | Let i egne data etter tre mønstre som kan være nyttige for ideen |
+
+### Journalisten: intervju kundene
+
+Bruk verdiforslagslerretet til å forberede intervjuene og holde orden på alt du får vite.
+
+1. **Lag en kundeprofil.** Sett opp jobbene, godene og vondtene du tror kjennetegner kunden, og ranger dem.
+2. **Lag en disposisjon.** Hva vil du vite? Utled spørsmålene fra kundeprofilen, og spør om de viktigste jobbene, godene og vondtene.
+3. **Gjennomfør intervjuet** etter grunnreglene under.
+4. **Noter.** Før det du fikk vite inn i en tom kundeprofil. Noter også det du lærte om forretningsmodellen.
+5. **Gå gjennom.** Bør intervjuspørsmålene endres ut fra det du har funnet ut?
+6. **Se etter mønstre.** Finner du beslektede jobber, goder og vondter? Hva skiller seg ut? Hva er likt og ulikt?
+7. **Syntetiser.** Lag én samlet kundeprofil for hvert kundesegment som trer frem etter alle intervjuene. Noter den viktigste kunnskapen på gule lapper.
+
+### Grunnregler for intervjuer
+
+Legg vekt på å avdekke det som er viktigst for kundene, ikke på å selge dem ferdige løsninger.
+
+| Regel | I praksis |
+|---|---|
+| 1. Tenk som en nybegynner | Lytt med åpent sinn og friske ører, og unngå å fortolke svarene. Utforsk særlig de uventede jobbene, godene og vondtene |
+| 2. Lytt mer enn du snakker | Målet er å lytte og lære, ikke å informere eller overbevise. Tid brukt på egne oppfatninger går på bekostning av det du kan få vite |
+| 3. Få tak i fakta, ikke meninger | Ikke «ville du …?», men «når var forrige gang du …?» |
+| 4. Spør «hvorfor» | «Hvorfor trenger du å …?» «Hvorfor er det viktig for deg?» «Hvorfor er det et problem?» |
+| 5. Målet er å lære, ikke å selge | Ikke «kunne du tenke deg å kjøpe løsningen vår?», men «hvilke kriterier legger dere til grunn når dere skal kjøpe …?» |
+| 6. Ikke nevn løsningen for tidlig | Ikke «løsningen vår gjør …», men «hva er de viktigste utfordringene dere sliter med?» |
+| 7. Følg opp | Be om lov til å beholde kontaktopplysningene, så du kan komme tilbake med flere spørsmål eller teste prototyper |
+| 8. Åpne alltid nye dører | «Hvem andre bør jeg snakke med?» |
+
+- Intervjuer er et fint utgangspunkt, men gir vanligvis ikke nok eller pålitelig nok informasjon til kritiske avgjørelser. Bak dem opp med andre undersøkelser, slik gode journalister graver frem historien bak det som blir sagt.
+- Gode notater er sentralt.
+
+### Antropologen: besøk kundens virkelighet
+
+Det kundene gjør i hverdagen, i sine naturlige omgivelser, er ofte noe annet enn det de tror de gjør, eller forteller i intervjuer, undersøkelser og fokusgrupper.
+
+| Metode | Hva du gjør |
+|---|---|
+| Bo hjemme hos kunden | Vær sammen med familien i noen dager og ta del i de daglige rutinene. Finn ut hva som driver personen |
+| Arbeid side om side | Arbeid sammen med eller ved siden av en potensiell kunde, for eksempel i et rådgivningsoppdrag. Hva holder vedkommende våken om natten? |
+| Observer handleatferd | Gå i en butikk og observer handlende i ti timer. Ser du mønstre? |
+| Skygg kunden en hel dag | Følg en potensiell kunde gjennom dagen. Noter alle jobbene, godene og vondtene, med klokkeslett |
+
+**Øvelse: en dag i kundens liv.** Mål: forstå bedre den verdenen kunden lever i. Resultat: en oversikt over kundens dag, med de viktigste jobbene, godene og vondtene til kunden du skygget.
+
+### Identifiser mønstre i kundeundersøkelsene
+
+Se etter kunder som har lignende jobber, goder eller vondter.
+
+_Notatene stoppet her._
