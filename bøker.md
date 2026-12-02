@@ -21,7 +21,7 @@ Sist oppdatert: 2026-11-02
 
 | Bok | Forfatter | Hvorfor | Status |
 |---|---|---|---|
-| Tenke, fort og langsomt | Daniel Kahneman | Hvorfor vi tar dårlige valg. Jobb og skredterreng | [ ] |
+| [Tenke, fort og langsomt](tenke-fort-og-langsomt.md) | Daniel Kahneman | Hvorfor vi tar dårlige valg. Jobb og skredterreng | [ ] sammendrag sett, se notater |
 | Thinking in Systems | Donella Meadows | Systemtenkning, grunnlag for mye annet | [ ] påbegynt? |
 | The Scout Mindset | Julia Galef | Se ting som de er, ikke som du ønsker. Kort | [ ] |
 
