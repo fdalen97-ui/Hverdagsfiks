@@ -1,16 +1,18 @@
 # Prisrapport
 
-Sist oppdatert: **2026-12-02 00:55**. Oppdateres automatisk av GitHub Actions.
+Sist oppdatert: **2026-12-03 06:04**. Oppdateres automatisk av GitHub Actions.
 
 ## Varsler denne runden
 
-- 🏆 **Hjelm Sweet Protection Ascender MIPS**: ny laveste pris 2 246 kr (før: 2 258 kr, 2026-11-26)
+- Ingen nye varsler.
 
 ## Beste pris per vare
 
 | Pri | Kategori | Vare | Beste pris nå | Hvor | Målpris | Lavest sett | Under mål? | Notat |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Skalljakke | Skalljakke Bergans Y MountainLine Bold 3L | **3 099 kr** | [Bergans](https://www.bergans.com/no/p/3086-y-mountainline-bold-3l-shell-jacket-men) | 2 800 kr | 3 099 kr (2026-11-09) |  | Outlet, str. L. Benchmark for ny jakke. |
+| 1 | Skallbukse | Selebukse Bergans Y MountainLine Breathe 3L Bib | **4 231 kr** | [Bergzeit (DE) (362 EUR)](https://www.bergzeit.de/p/bergans-herren-y-mountainline-breathe-3l-shell-bib-hose/1133983/) | 4 000 kr | 4 231 kr (2026-12-03) |  | Str. 52. Bergzeit er tysk pris; levert til Norge ca. 4 400–4 600 kr. |
+| 1 | Skalljakke | Skalljakke Bergans Y MountainLine Bold 3L | **3 099 kr** | [Bergans](https://www.bergans.com/no/p/3086-y-mountainline-bold-3l-shell-jacket-men) | 2 800 kr | 3 099 kr (2026-11-09) |  | Kjøpt 20.11 i XL for 3 099 kr. Følges for prisjustering (BLACK26 gir 20 % ekstra på outlet til 30.11). |
+| 1 | Topptur | Staver Black Diamond Traverse | **999 kr** | [Fjellsport](https://www.fjellsport.no/turutstyr/ski-utstyr/staver/teleskopstaver/black-diamond-traverse-ski-poles-desert-sky-FS637229) | 900 kr | 999 kr (2026-12-03) |  |  |
 | 1 | Topptur | Hjelm Sweet Protection Ascender MIPS | **2 246 kr** | [Bergzeit (DE) (192 EUR)](https://www.bergzeit.de/p/sweet-protection-ascender-mips-skihelm/5037653/) | 1 850 kr | 2 246 kr (2026-12-02) |  | Str. M/L. Bergzeit er tysk pris uten norsk mva/frakt. |
 | 2 | Hodelykt | Hodelykt Petzl Actik Core (rødt lys) | **749 kr** | [Alpinstore (64 EUR)](https://www.alpinstore.com/no/625055-petzl-lampe-actik-core-rd-.html) | 700 kr | 702 kr (2026-11-16) |  |  |
 | 9 | Topptur | Feller Pomoca Tour Explore R2C (referanse) | **2 799 kr** | [Fjellsport](https://www.fjellsport.no/merker/pomoca/pomoca-tour-explore---r2c-130mm-yellow-FS260067) | 2 000 kr | 2 799 kr (2026-11-09) |  | Allerede kjøpt for 2 699 kr. Faller prisen mye før du klipper fellene, kan du vurdere retur. |
