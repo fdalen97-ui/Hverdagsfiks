@@ -48,16 +48,34 @@ Fire ting å merke seg:
 - Agent 365 lisensieres per bruker, ikke per agent. Agentene trenger ikke egne lisenser.
 - Navnene varierer i Microsofts dokumentasjon. Microsoft 365 Copilot og Microsoft Copilot brukes om hverandre. Den fulle lisensen kalles nå Premium, i motsetning til Copilot Chat og Copilot Basic. DSPM for AI er i ferd med å gå inn i en ny, samlet DSPM.
 
-### Hva som er forbruk
+### Inkludert i lisensen, og hva som er forbruk
 
-Microsoft deler nå Copilot i to. Hverdags-KI ligger i lisensen. Avansert KI, altså agenter som jobber lenge eller uten tilsyn, går på forbruk og krever lisensen i bunn.
+Microsoft deler nå Copilot i to. Hverdags-KI ligger i lisensen til fast pris per bruker. Avansert KI, altså arbeid man gir fra seg til agenter som jobber lenge eller uten tilsyn, går på forbruk og krever lisensen i bunn.
+
+Inkludert, alltid:
+
+- E5: Purview, Defender, Entra ID P2 og Intune
+- Microsoft 365 Copilot med arbeidsdata
+- Microsoft Agent 365
+- Microsoft Entra Suite
+- SharePoint Advanced Management
+
+Forbruk:
+
+- **Copilot Studio-agenter.** Kjøringene måles i Copilot Credits.
+- **Autofyll-kolonner i SharePoint.** Henter ut, oppsummerer eller lager innhold fra filer i et dokumentbibliotek og lagrer det i kolonner. Betaling etter bruk.
+- **Avanserte funksjoner.** Cowork, avansert arbeid i SharePoint og OneDrive, og agenter med Work IQ.
 
 Forbruk måles i Copilot Credits. De kjøpes som forhåndsbetalte pakker eller betales etter bruk gjennom et Azure-abonnement. Ubrukte kreditter fra en pakke overføres ikke til neste måned.
 
+Detaljene, bruk for bruk:
+
 | Bruk | Dekket av lisensen? |
 |---|---|
-| Ansatt med Copilot-lisens bruker Copilot i appene | Ja |
-| Ansatt med Copilot-lisens bruker en agent, og agenten handler med brukerens identitet | Ja, også agenter bygget i Copilot Studio |
+| Ansatt med Copilot-lisens bruker Copilot i appene | Ja, innenfor grenser for rimelig bruk |
+| Ansatt med Copilot-lisens bruker en agent, og agenten handler med brukerens identitet | Ja, også agenter bygget i Copilot Studio. Kjøringen måles, men vises som ikke-fakturerte kreditter |
+| Autofyll-kolonner i SharePoint | Nei. Betaling etter bruk |
+| Avansert arbeid i SharePoint og OneDrive, og de kraftigste modellene | Nei. Forbruk |
 | Agent som kjører autonomt, startet av en hendelse eller en tidsplan | Nei. Forbruk til standard sats, også når alle har lisens |
 | Agent for brukere uten Copilot-lisens, eller for eksterne som kandidater | Nei. Forbruk |
 | Cowork, Copilot Code og Autopilot | Nei. Lisensen gir tilgang, men bruken faktureres som forbruk |
@@ -80,7 +98,18 @@ Satser i Copilot Studio, for å forstå hva som driver kostnaden:
 | Agentflyt, per 100 handlinger | 13 |
 | Resonneringsmodell, per 1000 tokens | 10 |
 
-Ett svar som slår opp i virksomhetens data koster altså 12 kreditter. Lange instrukser og resonneringsmodeller driver forbruket raskt opp. Sett utgiftsgrenser per bruker, gruppe og agent i Cost management i admin-senteret.
+Ett svar som slår opp i virksomhetens data koster altså 12 kreditter. Lange instrukser og resonneringsmodeller driver forbruket raskt opp.
+
+### Kostnadsstyring
+
+Styres i Cost management i Microsoft 365 admin-senter.
+
+- **Av til det slås på.** Forbrukstjenestene er synlige for brukerne, men ingenting faktureres før en administrator har laget en utgiftspolicy.
+- **Budsjetter.** Per bruker, gruppe og agent, med varsler når forbruket når en terskel.
+- **Ved grensen.** Virksomheten velger hva som skjer: en advarsel, en måte å be om mer på, eller stopp.
+- **Innsyn.** Rapporter per bruker, gruppe, agent, tjeneste og betalingsmåte. Agent 365 viser i tillegg hvor mange som bruker agentene og hvor mange timer de kjører. Det gjør det mulig å se hvor KI faktisk brukes, og hvor det lønner seg å satse.
+- **Fordeling.** Forbruket kan legges på riktig avdeling gjennom Azure-abonnement eller ressursgruppe.
+- **For brukeren.** Den enkelte ser sitt eget kredittforbruk i Copilot. Når noen når grensen for rimelig bruk i lisensen, får de en advarsel og kan bytte til automatisk modellvalg uten kostnad.
 
 ## 2. Tre nivåer
 
@@ -360,6 +389,7 @@ Forbruk:
 - [Usage-based billing and cost management for Copilot Credits](https://learn.microsoft.com/en-us/copilot/plan/usage-based-billing-overview-copilot-credits) (Microsoft Learn)
 - [Microsoft Copilot pay-as-you-go overview](https://learn.microsoft.com/en-us/copilot/plan/pay-as-you-go-overview) (Microsoft Learn)
 - [Fabric Copilot capacity](https://learn.microsoft.com/en-us/fabric/enterprise/fabric-copilot-capacity) (Microsoft Learn)
+- [Overview of autofill columns in SharePoint](https://learn.microsoft.com/en-us/microsoft-365/documentprocessing/autofill-overview) (Microsoft Learn)
 
 Nivåer og livssyklus:
 
