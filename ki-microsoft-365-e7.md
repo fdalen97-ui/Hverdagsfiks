@@ -110,6 +110,36 @@ Vurdering: start på nivå 1 og gå opp bare når det trengs. Nivå 2 når samme
 
 Kontekst er det viktigste for KI. Copilot er nyttig fordi den kjenner arbeidsdataene: e-post, møter, filer og chat, avgrenset av brukerens egne tilganger. Microsoft kaller dette laget Work IQ. Derfor er orden i data og tilganger den viktigste forutsetningen, og derfor gir en agent med riktige kilder bedre svar enn en generell chat.
 
+### Nivå 2 i detalj: Agent Builder
+
+Den enkle veien til en egen agent. Ingen utvikler trengs.
+
+- **Beskriv agenten.** Forklar med vanlig språk hva den skal gjøre, eller skriv instruksjonen selv.
+- **Gi den kilder.** SharePoint-filer og -områder, nettsider, og data fra andre systemer via Copilot-koblinger.
+- **Test den.** Prøv agenten før den deles.
+- **Del den.** Med kollegaer eller grupper, eller send den inn til virksomhetens katalog for godkjenning.
+
+Begrensninger:
+
+- Agenten kan ikke utføre handlinger i andre systemer.
+- Den kan ikke brukes i gruppechat og 1:1-chat i Teams.
+- SharePoint-filer deles automatisk bare med bestemte sikkerhetsgrupper. Ellers må tilgangene settes manuelt.
+- Nettsider som kilde kan være sperret av administrator.
+
+### Nivå 3 i detalj: Copilot Studio
+
+Neste nivå. Samme byggeklosser, men mer avansert, og det krever mer teknisk kompetanse og forvaltning.
+
+| Område | Hva Copilot Studio gir |
+|---|---|
+| **Koblinger** | Agenten henter data og utfører handlinger i andre systemer |
+| **Arbeidsflyt** | Faste sekvenser av steg som kjøres likt hver gang. Agenten kan starte på en hendelse eller en tidsplan |
+| **Kunnskap** | Flere og større kilder, og oppslag i hele virksomhetens data |
+| **Kanaler** | Copilot, Teams og SharePoint, og eksterne kanaler som en nettside |
+| **Styring** | Miljøer for utvikling, test og produksjon, regler for koblinger, og kontrollert utrulling |
+
+Det som følger med på kjøpet: noen må eie agenten, noen må forvalte miljøene, og forbruket må ha et budsjett.
+
 ### Fra nivå 2 til nivå 3
 
 En agent fra Agent Builder kan kopieres til Copilot Studio. Kopien er et øyeblikksbilde og holdes ikke synkronisert, og noen kunnskapskilder må settes opp på nytt.
