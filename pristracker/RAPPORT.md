@@ -1,6 +1,6 @@
 # Prisrapport
 
-Sist oppdatert: **2026-12-04 23:31**. Oppdateres automatisk av GitHub Actions.
+Sist oppdatert: **2026-12-05 15:24**. Oppdateres automatisk av GitHub Actions.
 
 ## Varsler denne runden
 
@@ -12,18 +12,14 @@ Sist oppdatert: **2026-12-04 23:31**. Oppdateres automatisk av GitHub Actions.
 |---|---|---|---|---|---|---|---|---|
 | 1 | Skallbukse | Selebukse Bergans Y MountainLine Breathe 3L Bib | **4 186 kr** | [Bergzeit (DE) (358 EUR)](https://www.bergzeit.de/p/bergans-herren-y-mountainline-breathe-3l-shell-bib-hose/1133983/) | 4 000 kr | 4 186 kr (2026-12-04) |  | Str. 52. Bergzeit er tysk pris; levert til Norge ca. 4 400–4 600 kr. |
 | 1 | Skalljakke | Skalljakke Bergans Y MountainLine Bold 3L | **3 099 kr** | [Bergans](https://www.bergans.com/no/p/3086-y-mountainline-bold-3l-shell-jacket-men) | 2 800 kr | 3 099 kr (2026-11-09) |  | Kjøpt 20.11 i XL for 3 099 kr. Følges for prisjustering (BLACK26 gir 20 % ekstra på outlet til 30.11). |
+| 1 | Topptur | Staver Black Diamond Traverse | **999 kr** | [Fjellsport](https://www.fjellsport.no/turutstyr/ski-utstyr/staver/teleskopstaver/black-diamond-traverse-ski-poles-desert-sky-FS637229) | 900 kr | 649 kr (2026-12-03) |  |  |
 | 1 | Topptur | Hjelm Sweet Protection Ascender MIPS | **2 267 kr** | [Bergzeit (DE) (194 EUR)](https://www.bergzeit.de/p/sweet-protection-ascender-mips-skihelm/5037653/) | 1 850 kr | 1 599 kr (2026-12-03) |  | Str. M/L. Bergzeit er tysk pris uten norsk mva/frakt. |
-| 1 | Topptur | Staver Black Diamond Traverse | **–** | – | 900 kr | 649 kr (2026-12-03) |  |  |
-| 2 | Hodelykt | Hodelykt Petzl Actik Core (rødt lys) | **–** | – | 700 kr | 702 kr (2026-11-16) |  |  |
-| 9 | Topptur | Feller Pomoca Tour Explore R2C (referanse) | **–** | – | 2 000 kr | 2 799 kr (2026-11-09) |  | Allerede kjøpt for 2 699 kr. Faller prisen mye før du klipper fellene, kan du vurdere retur. |
+| 2 | Hodelykt | Hodelykt Petzl Actik Core (rødt lys) | **1 085 kr** | [Outnorth](https://www.outnorth.com/no/varemerker/petzl/petzl-actik-core-red-P481-3903) | 700 kr | 702 kr (2026-11-16) |  |  |
+| 9 | Topptur | Feller Pomoca Tour Explore R2C (referanse) | **2 799 kr** | [Fjellsport](https://www.fjellsport.no/merker/pomoca/pomoca-tour-explore---r2c-130mm-yellow-FS260067) | 2 000 kr | 2 799 kr (2026-11-09) |  | Allerede kjøpt for 2 699 kr. Faller prisen mye før du klipper fellene, kan du vurdere retur. |
 
 ## Sider som ikke ga pris denne runden
 
-- Hodelykt Petzl Actik Core (rødt lys): Outnorth – blokkert (403) (https://www.outnorth.com/no/varemerker/petzl/petzl-actik-core-red-P481-3903)
-- Hodelykt Petzl Actik Core (rødt lys): Fjellsport – blokkert (403) (https://www.fjellsport.no/merker/petzl/petzl-actik-core-black-P481-3905)
-- Staver Black Diamond Traverse: Outnorth – blokkert (403) (https://www.outnorth.com/no/varemerker/black-diamond/black-diamond-traverse-ski-poles-desert-sky-FS637229)
-- Staver Black Diamond Traverse: Fjellsport – blokkert (403) (https://www.fjellsport.no/turutstyr/ski-utstyr/staver/teleskopstaver/black-diamond-traverse-ski-poles-desert-sky-FS637229)
-- Feller Pomoca Tour Explore R2C (referanse): Fjellsport – blokkert (403) (https://www.fjellsport.no/merker/pomoca/pomoca-tour-explore---r2c-130mm-yellow-FS260067)
+- Alle sider svarte.
 
 ## Husk før du kjøper
 
