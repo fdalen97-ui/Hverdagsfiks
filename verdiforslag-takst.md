@@ -1,6 +1,6 @@
 # Eget verdiforslag: takstingeniører og takstmenn
 
-Sist oppdatert: 2026-12-02
+Sist oppdatert: 2026-12-07
 
 Første utkast til kundeprofil og verdikart, laget med øvelsene i [value-proposition-design.md](value-proposition-design.md). Alt her er antakelser som må testes i kundeintervjuer.
 
@@ -83,7 +83,7 @@ Fra teknikkene under «Forstå kundene» i [value-proposition-design-utforming.m
 
 ## Salg
 
-- Ledere og takstingeniører er to typer kunder i samme bedrift: kjøpere og brukere. Vurder å selge på ulik måte til dem.
+- Ledere og takstingeniører er to typer kunder i samme bedrift: kjøpere og brukere. Vurder å selge på ulik måte til dem. Første utkast til profil av kjøperen: [kundeprofil-kjoper-takst.md](kundeprofil-kjoper-takst.md).
 - Aksept fra ledelsen bør komme tidlig i budskapet når vi selger inn.
 - Potensiell verdistigning kan være et godt salgsargument overfor lederne.
 - Å fremstå i godt lys er viktig for kunden, og kan bety mer enn selve den tekniske løsningen.
@@ -165,6 +165,6 @@ Boka sjekker bare smertestillende og oppturer. Koblingen under er min, for å se
 4. Vurder om fremdriftsvisning og hjelp underveis skal inn i verdikartet. Det er et viktig gode uten dekning.
 5. Sett tall på godene og vondtene. Hvor mange minutter tar en rapport i dag, og hvor mange må spares for at det er «vesentlig»? Tallene er også svaret på tvilen om at løsningen ikke gir nok.
 6. Ranger jobber, vondter og goder, og produktene etter relevans.
-7. Lag en egen profil for ledere, og et eget lerret for beredskap.
-8. Kartlegg B2B-rollene i et takstfirma, se «Kundeprofiler i B2B» i [value-proposition-design.md](value-proposition-design.md). Takstingeniørene er sluttbrukere. Hvem er økonomisk kjøper, beslutningstaker, anbefaler, påvirker og mulig sabotør?
+7. Lag en egen profil for ledere, og et eget lerret for beredskap. Profilen av kjøperen er påbegynt i [kundeprofil-kjoper-takst.md](kundeprofil-kjoper-takst.md). Lerretet for beredskap gjenstår.
+8. Kartlegg B2B-rollene i et takstfirma, se «Kundeprofiler i B2B» i [value-proposition-design.md](value-proposition-design.md). Takstingeniørene er sluttbrukere. Hvem er økonomisk kjøper, beslutningstaker, anbefaler, påvirker og mulig sabotør? Første utkast står i [kundeprofil-kjoper-takst.md](kundeprofil-kjoper-takst.md).
 9. Mål verdiforslaget mot de ti egenskapene i [value-proposition-design-utforming.md](value-proposition-design-utforming.md).
