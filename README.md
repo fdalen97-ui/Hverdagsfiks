@@ -11,6 +11,7 @@ Personlige notater og beslutningsstøtte.
 - [Value Proposition Design: kundeprofil og verdikart](value-proposition-design.md) – kundejobber, vondter og goder, verdikartet, harmoni og kundeprofiler i B2B
 - [Value Proposition Design: utforming](value-proposition-design-utforming.md) – ti egenskaper ved gode verdiforslag, prototyper, utgangspunkter, push og pull, seks teknikker for kundeinnsikt
 - [Eget verdiforslag: takstingeniører og takstmenn](verdiforslag-takst.md) – første utkast til kundeprofil og verdikart
+- [Kundeprofil: den vi selger til](kundeprofil-kjoper-takst.md) – kjøperen i takstforetaket, rollene i kjøpet og hva som må testes
 - [Zero to One](zero-to-one.md) – gå fra 0 til 1, Thiels fire motprinsipper, unngå konkurranse, bygg monopol
 - [Tenke, fort og langsomt](tenke-fort-og-langsomt.md) – System 1 og System 2, gorilla-eksperimentet
 - [Steal Like an Artist](steal-like-an-artist.md) – lesenotater, Austin Kleon
