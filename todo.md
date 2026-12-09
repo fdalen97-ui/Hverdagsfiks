@@ -1,6 +1,6 @@
 # To do
 
-Sist oppdatert: 2026-12-02
+Sist oppdatert: 2026-12-04
 
 ## Økonomi
 
@@ -23,6 +23,9 @@ Sist oppdatert: 2026-12-02
 - [ ] **Sjekke søkeord for takstløsningen**
   - Google søketrender og søkeordplanleggeren: rapportskriving, heve kvaliteten, dokumentasjon, tar tid
   - Hvor ofte blir de søkt etter? Noter funn i [verdiforslag-takst.md](verdiforslag-takst.md)
+- [ ] **Sjekke ut Clipchamp**
+  - Test på 30–60 min: video fra en PowerPoint med Copilot, og skjermopptak med norsk teksting
+  - Fremgangsmåte og beslutningsregel står i [ki-microsoft-365-e7.md](ki-microsoft-365-e7.md)
 - [ ] **Få de typiske kundeproblemene til Sigurd**
   - De tre vanligste spørsmålene, klagene og forespørslene fra den daglige kundekontakten
   - Ha dette klart på sikt
