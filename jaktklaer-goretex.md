@@ -128,3 +128,23 @@ Tallene er øyeblikksbilder fra Trustpilot, Trusted Shops og Reco, hentet via s�
 | **Outnorth** | BD Traverse-staver | outnorth.fi 4,0 (3 300). outnorth.se 2,5 (ca. 2 000). outnorth.no: få | Trege refusjoner, defekte varer | Lav–middels. Åpent kjøp til 8.1 |
 
 **Slik reduserer du risikoen:** Betal med kredittkort eller Klarna (da kan du bestride kjøpet). Ta skjermbilde av pris og returvilkår. Prøv plagget innen 14 dager. Ved kjøp fra utlandet over 3 000 kr: regn med norsk mva (25 %) og fortollingsgebyr hvis butikken ikke krever inn mva selv.
+
+## Oppdatering 12.12.2026: Hogna foretrukket, og Norrøna Finnskogen-priser
+
+- **Passform:** Järnheimr Reinheimen 2.0-buksa (med seler) er prøvd. Hogna 3L-buksa satt bedre. Vurderer retur av Järnheimr.
+- **Selebukse:** Brukt Bergans Bold 3L Bib i 52 tilbudt for 2 600 kr inkl. frakt (FINN 482111641, med kvittering fra Bergans Stavanger 28.11.2025).
+
+### Norrøna Finnskogen Gore-Tex Pants: prisnivå
+
+En full prishistorikk år for år er ikke funnet. Prisjakt har grafen, men den hentes ikke automatisk (se `pristracker/README.md`). Dette er prisene som er funnet:
+
+| Pris | Hvor | Merknad |
+|---|---|---|
+| **3 499 kr** | Jakt & Friluft, outlet (før 4 899 kr) | Laveste nypris funnet. Udatert, gjaldt utgått grønn variant |
+| 4 699–4 899 kr | Prisradar, og «nypris» oppgitt i bruktannonser | Tidligere veiledende pris |
+| **5 999 kr** | [Jakt & Friluft](https://www.jaktogfriluft.no/klar/bukser/jaktbukser/norrona-finnskogen-gore-tex-pants-mw-green) (L på lager 12.12), Sport 1, Prisjakt | Dagens pris |
+| 1 700–3 800 kr | FINN, brukt | Bukse fra 1 700 kr, sett (jakke + bukse) 2 800–3 800 kr |
+
+Veiledende pris har altså steget ca. 1 100–1 300 kr. Norrøna deltar ikke i Black Friday, så nypris under ca. 4 000 kr kommer bare når en farge eller årgang selges ut.
+
+**Vurdering:** Jeger.no ga Finnskogen 6/10 i 2021 («ytterstoff trekker vann», få jaktdetaljer). Til 5 999 kr er den 2 000 kr dyrere enn Hogna 3L (3 999 kr hos Bergans 12.12, på lager), som fikk 8/10 og som passer. Finnskogen er bare et godt kjøp brukt, eller ny til ca. 3 500 kr.
