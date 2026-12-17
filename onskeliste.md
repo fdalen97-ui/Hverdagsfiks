@@ -1,6 +1,6 @@
 # Ønskeliste
 
-*Sist oppdatert 13. desember 2026. Laget fra notatene i dette repoet. Jeg vet ikke sikkert hva som allerede er kjøpt, så stryk det som ikke stemmer.*
+*Sist oppdatert 17. desember 2026. Laget fra notatene i dette repoet. Jeg vet ikke sikkert hva som allerede er kjøpt, så stryk det som ikke stemmer.*
 
 Størrelser: **L** i overdeler, **52 / L** i bukser, 181 cm. Hodemål til hjelm må måles.
 
@@ -30,6 +30,7 @@ Størrelser: **L** i overdeler, **52 / L** i bukser, 181 cm. Hodemål til hjelm 
 | Solbriller kategori 3–4 | 500–1 000 kr | Til bre og vårsnø |
 | Bivvybag (nødpose) | 300–700 kr | – |
 | Barbour paisley-lommetørklær, 3 stk | 600 kr | £19–25 i Storbritannia |
+| Fjällräven Badge Långtradarkeps, Fossil, L/XL | 599 kr | Prøvd i butikk. Ca. 45 € hos Fjällräven |
 | Skarejern til ATK Crest 10 | 600–900 kr | Må passe 96 mm ski |
 
 ## 1 000–3 000 kr
@@ -40,6 +41,8 @@ Størrelser: **L** i overdeler, **52 / L** i bukser, 181 cm. Hodemål til hjelm 
 | **Barbour Blair Tailored Tartan Cord Shirt**, Classic Tartan, L | 1 700 kr | Prøvd i butikk |
 | **Bergans Hogna Windblock Jacket**, L | 1 874–2 499 kr | Jakt og mellomlag |
 | **Hansen & Jacob 8W Corduroy Overshirt**, Deep Brown, L | 2 699 kr | Prøvd i butikk. Rimeligere: Gilli Cord Overshirt, 1 379 kr hos Follestad |
+| **Norrøna femund flannel Shirt**, Navy Blazer, L | 2 199 kr | Prøvd i butikk. Samme pris hos Fjellsport og Outnorth |
+| **Norrøna tamok warm3 Jacket**, Cowhide/Port, L | 2 499 kr | Prøvd i butikk. Samme pris overalt |
 | Lett dun- eller syntetjakke | 1 500–3 000 kr | Til pauser på tur |
 | Brukt Järnheimr Reinheimen 2.0-jakke, L | 2 600–2 800 kr | FINN 482039339 |
 
