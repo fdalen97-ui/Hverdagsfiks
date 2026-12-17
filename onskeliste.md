@@ -25,6 +25,7 @@ Størrelser: **L** i overdeler, **52 / L** i bukser, 181 cm. Hodemål til hjelm 
 | **Teleskopstaver: Black Diamond Traverse** | 650–1 000 kr | 649 kr hos Outnorth 27.11 |
 | **Hodelykt med rødt lys: Petzl Actik Core** | 700–850 kr | 839 kr hos Fjellsport 27.11 |
 | Skibriller | 600–900 kr | Alpina, 30 % med medlemsrabatt |
+| **Slipestein: Naniwa 1000/3000** og rettematte | 730–900 kr | Se [knivsliping](knivsliping.md) |
 | Ullundertøy, sett (Janus eller Devold) | 600–950 kr | Str. L |
 | Varme votter | 500–900 kr | – |
 | Solbriller kategori 3–4 | 500–1 000 kr | Til bre og vårsnø |
