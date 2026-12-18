@@ -1,4 +1,4 @@
-Prisvarsler 2026-12-17 20:45
+Prisvarsler 2026-12-18 12:21
 
 - 🎯 **Feller Pomoca Tour Explore R2C (referanse)** er på/under målpris 2 000 kr: **1 999 kr** hos Fjellsport – https://www.fjellsport.no/merker/pomoca/pomoca-tour-explore---r2c-130mm-yellow-FS260067
 
