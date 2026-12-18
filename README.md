@@ -13,6 +13,7 @@ Personlige notater og beslutningsstøtte.
 - [Eget verdiforslag: takstingeniører og takstmenn](verdiforslag-takst.md) – første utkast til kundeprofil og verdikart
 - [Zero to One](zero-to-one.md) – gå fra 0 til 1, Thiels fire motprinsipper, unngå konkurranse, bygg monopol
 - [Tenke, fort og langsomt](tenke-fort-og-langsomt.md) – System 1 og System 2, gorilla-eksperimentet
+- [UX-lover: 30 lover i seks trinn](ux-lover.md) – Laws of UX ordnet fra øye til minne, feller, sjekkliste for skjermbilder og «sjekk deg selv»
 - [Steal Like an Artist](steal-like-an-artist.md) – lesenotater, Austin Kleon
 - [Skalljakke til topptur 2027](skalljakke-rapport-2027.md) – rangert analyse av nye og brukte skalljakker
 - [Skallsett: jakke + selebukse](skallsett-jakke-og-selebukse.md) – bib eller bukse, Fri Flyt-karakterer, rangerte kandidater, målpriser og handleplan for Black Week
