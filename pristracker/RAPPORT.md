@@ -1,6 +1,6 @@
 # Prisrapport
 
-Sist oppdatert: **2026-12-25 21:34**. Oppdateres automatisk av GitHub Actions.
+Sist oppdatert: **2026-12-26 12:42**. Oppdateres automatisk av GitHub Actions.
 
 ## Varsler denne runden
 
