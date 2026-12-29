@@ -1,9 +1,18 @@
 # To do
 
-Sist oppdatert: 2026-12-02
+Sist oppdatert: 2026-12-29
+
+## Frister og papirer
+
+- [ ] **Svare NAV**
+  - Finn henvendelsen i innboksen på nav.no og sjekk svarfristen
+  - Svar og noter datoen her
 
 ## Økonomi
 
+- [ ] **Få oversikt over banker og kontoer**
+  - List opp alle banker, kontoer, kort, lån og spareavtaler
+  - Rydd opp: avslutt eller slå sammen det som ikke er i bruk
 - [ ] **Betale Tekan**
   - Finn faktura/forfallsdato i nettbanken eller e-post
   - Betal og lagre kvittering
