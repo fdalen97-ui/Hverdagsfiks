@@ -1,4 +1,4 @@
-Prisvarsler 2026-12-29 22:50
+Prisvarsler 2026-12-30 13:52
 
 - 🎯 **Selebukse Bergans Y MountainLine Breathe 3L Bib** er på/under målpris 4 000 kr: **3 901 kr** hos Bergzeit (DE) (333 EUR) – https://www.bergzeit.de/p/bergans-herren-y-mountainline-breathe-3l-shell-bib-hose/1133983/
 
