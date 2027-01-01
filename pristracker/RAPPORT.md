@@ -1,6 +1,6 @@
 # Prisrapport
 
-Sist oppdatert: **2026-12-31 22:25**. Oppdateres automatisk av GitHub Actions.
+Sist oppdatert: **2027-01-01 14:41**. Oppdateres automatisk av GitHub Actions.
 
 ## Varsler denne runden
 
@@ -19,7 +19,7 @@ Sist oppdatert: **2026-12-31 22:25**. Oppdateres automatisk av GitHub Actions.
 
 ## Sider som ikke ga pris denne runden
 
-- Staver Black Diamond Traverse: Outnorth – fant ikke pris på siden (https://www.outnorth.com/no/varemerker/black-diamond/black-diamond-traverse-ski-poles-desert-sky-FS637229)
+- Alle sider svarte.
 
 ## Husk før du kjøper
 
